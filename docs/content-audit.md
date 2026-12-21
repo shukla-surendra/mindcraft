@@ -189,9 +189,10 @@ The goal is a curriculum, not just more exercises, while keeping the app's archi
 - All 16 existing C exercises and 6 D exercises are linked to the philosophy cards.
 - Slot C rotates through three tracks. The bank has 168 exercises and 65 concepts.
 
+**English structure and fluency (done):** see `docs/english-plan.md`. Slot D rotates through four tracks, so English appears in 3 of every 4 sessions. The bank has 216 exercises and 96 concepts.
+
 **Next (reordered at your request):**
 
-- English structure and fluency (see `docs/english-plan.md`)
 - Phase 3: psychology, power and office politics
 - Phase 4: emotional intelligence
 - General knowledge, once section G of the brief is supplied

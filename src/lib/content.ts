@@ -8,11 +8,17 @@ import biasTrack from '../content/tracks/biases.json';
 import toolsTrack from '../content/tracks/thinking.json';
 import indianTrack from '../content/tracks/indian.json';
 import schoolsTrack from '../content/tracks/western.json';
+import phrasesTrack from '../content/tracks/english-phrases.json';
+import structureTrack from '../content/tracks/english-structure.json';
+import fluencyTrack from '../content/tracks/english-fluency.json';
 import reasoningConcepts from '../content/concepts/reasoning.json';
 import biasConcepts from '../content/concepts/biases.json';
 import thinkingConcepts from '../content/concepts/thinking.json';
 import indianConcepts from '../content/concepts/indian.json';
 import westernConcepts from '../content/concepts/western.json';
+import phraseConcepts from '../content/concepts/english-phrases.json';
+import structureConcepts from '../content/concepts/english-structure.json';
+import fluencyConcepts from '../content/concepts/english-fluency.json';
 
 export type ExType = 'A' | 'B' | 'C' | 'D' | 'E' | 'F';
 
@@ -72,14 +78,14 @@ export const LEVELS = [
   { name: 'Expert', about: 'Ambiguous real-world situations, interdisciplinary analysis, long-term consequences, advanced debates and decisions under uncertainty.' },
 ];
 
-export const ALL: Exercise[] = [...level1, ...level2, ...level3, ...level4, ...reflection, ...logicTrack, ...biasTrack, ...toolsTrack, ...indianTrack, ...schoolsTrack] as Exercise[];
+export const ALL: Exercise[] = [...level1, ...level2, ...level3, ...level4, ...reflection, ...logicTrack, ...biasTrack, ...toolsTrack, ...indianTrack, ...schoolsTrack, ...phrasesTrack, ...structureTrack, ...fluencyTrack] as Exercise[];
 export const trackOf = (e: Exercise) => e.track || 'core';
 const byId = new Map(ALL.map((e) => [e.id, e]));
 export const getExercise = (id: string) => byId.get(id);
 export const typeMeta = (t: ExType) => TYPES.find((x) => x.id === t)!;
 export const trackMeta = (t: ExType, track: string) => typeMeta(t).tracks.find((x) => x.id === track) || typeMeta(t).tracks[0];
 
-export const CONCEPTS: Concept[] = [...reasoningConcepts, ...biasConcepts, ...thinkingConcepts, ...indianConcepts, ...westernConcepts] as Concept[];
+export const CONCEPTS: Concept[] = [...reasoningConcepts, ...biasConcepts, ...thinkingConcepts, ...indianConcepts, ...westernConcepts, ...phraseConcepts, ...structureConcepts, ...fluencyConcepts] as Concept[];
 const conceptById = new Map(CONCEPTS.map((c) => [c.id, c]));
 export const getConcept = (id: string) => conceptById.get(id);
 // Only ids that exist: cards may point at concepts planned for later phases.

@@ -1,6 +1,9 @@
 # English structure and fluency plan
 
-Status: **proposal, not yet built.** It is the next priority, ahead of psychology, power, office politics and emotional intelligence.
+Status: **built.** Steps E1–E5 are done.
+
+- Concept cards: `src/content/concepts/english-phrases.json` (13), `english-structure.json` (12) and `english-fluency.json` (5), 30 cards in all, with 238 phrases in the phrase bank.
+- Exercises: `src/content/tracks/english-phrases.json` (`DP-*`), `english-structure.json` (`DE-*`) and `english-fluency.json` (`DF-*`), 16 each, 48 in all. Every exercise has a model answer.
 
 The section of the original brief on English fluency was cut off, so this curriculum is my own proposal. It uses British spelling, which matches the rest of the app's content. American forms are noted where they differ in ways that matter.
 

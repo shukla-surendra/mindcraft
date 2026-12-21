@@ -1,0 +1,84 @@
+[
+{"id":"eng.prep","domain":"english","group":"English: speaking","title":"Speaking structures: PREP and STAR",
+"summary":"Simple frameworks for organising a spoken answer quickly: PREP for opinions, STAR for stories about your experience.",
+"explanation":"Fluency is partly about language and partly about knowing what to say next. Simple structures free your mind to focus on words. PREP is for opinions and recommendations: Point (your answer), Reason (why), Example (a specific case), Point (repeat your answer). STAR is widely used for interview answers about past experience: Situation (context), Task (your responsibility), Action (what you did, the longest part), Result (what happened, ideally with a number, and what you learned). Both structures put the main point early and end with a clear finish, which is what listeners need.",
+"keyIdeas":["PREP: Point, Reason, Example, Point","STAR: Situation, Task, Action, Result","Answer first, then explain","Spend most of a STAR answer on Action","End clearly; don't trail off"],
+"example":"PREP: “I think meetings should be shorter (point), because people lose focus after about half an hour (reason). In our team, when we cut weekly meetings from 60 to 30 minutes, we covered the same agenda (example). So shorter meetings would save time without losing anything (point).”",
+"phrases":[
+{"use":"PREP signposts","say":["I'd say that…","The main reason is…","For example, …","So, overall, …"]},
+{"use":"STAR signposts","say":["At the time, I was working on…","My job was to…","What I did was…","As a result, …","What I learned from that was…"]}
+],
+"natural":[
+{"stiff":"Firstly I will tell the background, then I will tell my answer.","natural":"In short, yes. Let me explain why."},
+{"stiff":"So… yes… that's all, I think.","natural":"So that's why I think we should do it."}
+],
+"pitfalls":["Long background before the point","Spending too long on Situation in STAR","Ending without restating the point"],
+"related":["eng.signposting","eng.storytelling","eng.persuading"],
+"sources":"PREP and STAR are widely taught frameworks in public speaking and interview coaching."},
+{"id":"eng.signposting","domain":"english","group":"English: speaking","title":"Signposting in speech",
+"summary":"Words and phrases that tell listeners where you are in a talk, what's coming and what matters most.",
+"explanation":"Readers can look back; listeners can't. Signposting helps listeners follow spoken English by announcing structure (“There are three reasons…”), marking transitions (“Second…”, “Moving on to…”), highlighting importance (“The key point is…”), and signalling the end (“So, to sum up…”). Signposting also helps the speaker: once you've said “There are three reasons”, you know what to do next. It's more repetitive than writing, and that's fine.",
+"keyIdeas":["Announce the structure","Number your points","Mark transitions clearly","Highlight what matters most","Signal the end"],
+"example":"“There are two things I want to say about this. The first is cost… The second, and more important, is timing… So, to sum up: the cost is manageable, but the timing is critical.”",
+"phrases":[
+{"use":"Announcing structure","say":["There are three things I'd like to mention.","I want to make two points.","Let me start with…"]},
+{"use":"Moving on","say":["The second point is…","Moving on to…","Another thing is…","Finally, …"]},
+{"use":"Highlighting","say":["The key thing is…","What really matters here is…","I'd like to stress that…"]},
+{"use":"Ending","say":["So, to sum up, …","In short, …","So the bottom line is…"]}
+],
+"natural":[
+{"stiff":"Another point. Another point. Another point.","natural":"First… Second… And finally…"}
+],
+"pitfalls":["Announcing three points and delivering two","Using the same transition every time","Too much signposting in very short answers"],
+"related":["eng.presenting","eng.prep","eng.linking"],
+"sources":"Cambridge English Business resources; Swan, Practical English Usage (discourse markers)."},
+{"id":"eng.fillers","domain":"english","group":"English: speaking","title":"Fillers, pauses and pace",
+"summary":"Reducing “um”, “like” and “you know”, using silent pauses instead, and speaking at a pace listeners can follow.",
+"explanation":"Fillers such as “um”, “er”, “like”, “you know” and “basically” are normal in natural speech; a few don't matter. Many fillers, though, make a speaker sound less confident and harder to follow. The most effective replacement is a short silent pause, which sounds thoughtful rather than hesitant. Other techniques: finish sentences fully before starting the next, use simple structures (PREP) so you know what comes next, and slow down slightly. Many speakers speed up when nervous; a comfortable pace for many listeners is roughly 130–160 words a minute, though it varies by situation. Recording yourself and counting fillers is a simple way to measure progress.",
+"keyIdeas":["Pauses sound more confident than fillers","Know your next point (use a structure)","Finish each sentence","Slow down when nervous","Record yourself and count fillers"],
+"example":"With fillers: “So, um, basically, the, like, main issue is, you know, cost.” With a pause: “The main issue… is cost.”",
+"phrases":[
+{"use":"Buying time naturally","say":["That's a good question. Let me think for a second.","How can I put this?","Let me give you an example."]},
+{"use":"Restarting cleanly","say":["Let me put that another way.","What I mean is…","In other words, …"]}
+],
+"natural":[
+{"stiff":"Um, so, basically, like, yeah…","natural":"[pause] So, the key point is…"},
+{"stiff":"You know, I mean, it's like, kind of difficult.","natural":"It's quite difficult."}
+],
+"pitfalls":["Trying to remove every filler, which can make speech stiff","Rushing to avoid silence","Starting sentences and abandoning them"],
+"related":["eng.prep","eng.signposting"],
+"sources":"Public speaking guidance, e.g. Toastmasters International; research on speech rate varies, so treat word-per-minute figures as rough guides."},
+{"id":"eng.storytelling","domain":"english","group":"English: speaking","title":"Telling a story",
+"summary":"Turning an experience into a short, memorable story with a clear shape, concrete details and a point.",
+"explanation":"Stories are easier to remember than lists of facts, which makes them powerful in presentations, interviews and meetings. A simple shape: situation (where and when, briefly), complication (what went wrong or what was at stake), resolution (what happened), and point (why it matters to the listener). Concrete detail makes a story vivid: one specific number, a quote or an image works better than general description. In spoken stories, past simple carries the main events, past continuous sets the background (“We were preparing for the launch when…”), and past perfect shows an earlier past (“We had already sent the invoices”).",
+"keyIdeas":["Situation → complication → resolution → point","One or two concrete details","Past simple for events, past continuous for background","Keep the setup short","Make the point clear for this audience"],
+"example":"“Two years ago, we were preparing for our biggest launch. The night before, our main server crashed. We spent six hours rebuilding it, and launched an hour late. That night taught us to always have a backup ready, which is why I'm proposing this investment.”",
+"phrases":[
+{"use":"Setting the scene","say":["A couple of years ago, …","I remember when…","We were working on…when…"]},
+{"use":"The turning point","say":["Then, suddenly, …","That's when we realised…","But there was a problem."]},
+{"use":"The point","say":["What I learned was…","The reason I'm telling you this is…","And that's why…"]}
+],
+"natural":[
+{"stiff":"There was a problem happened.","natural":"Something went wrong. / A problem came up."},
+{"stiff":"When I was going there, I was seeing the accident.","natural":"When I was going there, I saw an accident."}
+],
+"pitfalls":["Too much background before anything happens","No point, or a point that doesn't fit the audience","Mixing up past simple and past continuous"],
+"related":["eng.prep","eng.tenses","eng.persuading"],
+"sources":"Chip and Dan Heath, Made to Stick (2007); Swan, Practical English Usage (past tenses)."},
+{"id":"eng.explain-simply","domain":"english","group":"English: speaking","title":"Explaining complex ideas simply",
+"summary":"Making a technical or abstract idea clear to a non-expert using plain words, one step at a time, with an analogy.",
+"explanation":"Explaining simply is a test of understanding. A common method, often linked to the physicist Richard Feynman, is to try explaining the idea in plain words as if to a beginner, notice where you get stuck, and go back to fill the gap. Useful techniques: start with why it matters to the listener; give one idea at a time; use short sentences and everyday words; use an analogy (and say where it breaks down); give a concrete example with numbers; and check understanding. Avoid jargon, or define it the first time you use it.",
+"keyIdeas":["Start with why it matters","One idea at a time","Plain words; define necessary jargon","Analogy plus its limits","Concrete example, then check understanding"],
+"example":"“Compound interest means you earn interest on your interest. If you save 100 at 10% a year, after one year you have 110. The next year, you earn 10% of 110, not 100, so you have 121. Over many years, that snowball effect gets big.”",
+"phrases":[
+{"use":"Simplifying","say":["Put simply, …","In plain terms, …","The basic idea is…","Think of it like…"]},
+{"use":"Checking understanding","say":["Does that make sense so far?","Shall I give you an example?","Let me know if I'm going too fast."]},
+{"use":"Admitting limits of an analogy","say":["It's not a perfect comparison, but…","The analogy breaks down when…"]}
+],
+"natural":[
+{"stiff":"The API latency is caused by synchronous I/O bottlenecks.","natural":"The app is slow because it waits for one task to finish before starting the next."}
+],
+"pitfalls":["Oversimplifying until it's wrong","Talking down to the listener","Using an analogy as if it were exact"],
+"related":["eng.signposting","eng.prep","think.first-principles"],
+"sources":"The “Feynman technique” is a popular name for this method; see also Chip and Dan Heath, Made to Stick (2007)."}
+]
