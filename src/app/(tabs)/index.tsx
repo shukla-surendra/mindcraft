@@ -2,8 +2,8 @@ import { router } from 'expo-router';
 import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Btn, Card, H, Label, P, ScoreBar } from '../../components/ui';
-import { getExercise, LEVELS, TYPES } from '../../lib/content';
-import { attemptOn, displayStreak, finishSession, sessionAvg, startSession, todaysSession } from '../../lib/engine';
+import { getExercise, LEVELS, phraseOfDay, trackMeta, trackOf, TYPES } from '../../lib/content';
+import { attemptOn, displayStreak, finishSession, sessionAvg, startSession, today, todaysSession } from '../../lib/engine';
 import { useStore } from '../../lib/store';
 import { serif, useTheme } from '../../lib/theme';
 
@@ -100,7 +100,7 @@ export default function Today() {
                       <View style={st.row}>
                         <Text style={[st.letter, { color: id === next ? t.acc : t.bar }]}>{TYPES[i].id}</Text>
                         <View style={{ flex: 1 }}>
-                          <Text style={{ color: t.mut, fontSize: 13 }}>{TYPES[i].long} · {TYPES[i].min} min{review ? ' · review' : ''}</Text>
+                          <Text style={{ color: t.mut, fontSize: 13 }}>{trackOf(ex) === 'core' ? TYPES[i].long : `${TYPES[i].name} · ${trackMeta(ex.type, trackOf(ex)).name}`} · {TYPES[i].min} min{review ? ' · review' : ''}</Text>
                           <Text style={{ color: t.ink, fontSize: 17, fontWeight: '600', marginTop: 2 }}>{ex.title}</Text>
                           {a ? <View style={[st.row, { marginTop: 8 }]}><ScoreBar value={a.score} /><Text style={{ color: t.ink, fontWeight: '700', width: 36, textAlign: 'right' }}>{a.score.toFixed(1)}</Text></View> : null}
                         </View>
@@ -112,8 +112,24 @@ export default function Today() {
             </View>
           </>
         )}
+        <PhraseOfDay />
       </View>
     </ScrollView>
+  );
+}
+
+function PhraseOfDay() {
+  const t = useTheme();
+  const p = phraseOfDay(today());
+  if (!p) return null;
+  return (
+    <Pressable onPress={() => router.push(`/concept/${p.concept.id}`)} accessibilityRole="button" accessibilityLabel={`Phrase of the day: ${p.say}`}>
+      <Card>
+        <Label>English phrase of the day · {p.use}</Label>
+        <H size={22}>“{p.say}”</H>
+        <Text style={{ color: t.bar, fontSize: 14, fontWeight: '600', marginTop: 8 }}>From: {p.concept.title} →</Text>
+      </Card>
+    </Pressable>
   );
 }
 

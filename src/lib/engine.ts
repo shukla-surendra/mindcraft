@@ -1,4 +1,4 @@
-import { ALL, ExType, Exercise, getExercise, TYPES, typeMeta } from './content';
+import { ALL, CONCEPTS, dimsFor, ExType, Exercise, getExercise, trackOf, TYPES, typeMeta } from './content';
 
 export type Attempt = {
   date: string;
@@ -44,7 +44,7 @@ export const fmtDate = (s: string) => noon(s).toLocaleDateString(undefined, { da
 /* ---------- scoring ---------- */
 // The checklist is weighted above self-ratings, which people tend to inflate.
 export function scoreAttempt(ex: Exercise, covered: number[], ratings: Record<string, number>) {
-  const dims = typeMeta(ex.type).dims;
+  const dims = dimsFor(ex);
   const cov = ex.keyPoints.length ? covered.length / ex.keyPoints.length : 0;
   const rated = dims.map((d) => ratings[d]).filter((v) => v != null) as number[];
   const self = rated.length ? rated.reduce((a, b) => a + b, 0) / rated.length : cov * 10;
@@ -71,6 +71,12 @@ function schedule(s: State, id: string, score: number, date: string) {
 }
 
 /* ---------- building a session ---------- */
+// Slots with several tracks take turns: the preferred track moves on by one each session.
+export function preferredTrack(s: State, t: ExType, n = s.sessions.length) {
+  const tracks = typeMeta(t).tracks;
+  return tracks[n % tracks.length].id;
+}
+
 function pickFor(s: State, t: ExType, level: number, date: string, taken: Set<string>): string {
   const pool = ALL.filter((e) => e.type === t && !taken.has(e.id));
   if (t === 'F') {
@@ -79,13 +85,27 @@ function pickFor(s: State, t: ExType, level: number, date: string, taken: Set<st
     const list = fresh.length ? fresh : pool;
     return list[s.sessions.length % list.length].id;
   }
+  // 1. Reviews that are due come first, whatever their track.
   const due = pool.filter((e) => e.level <= level && s.review[e.id] && s.review[e.id].due <= date)
     .sort((a, b) => s.review[a.id].due.localeCompare(s.review[b.id].due));
   if (due.length) return due[0].id;
-  for (const l of [level, level - 1, level + 1, level - 2, level + 2, level - 3, level + 3]) {
-    const unseen = pool.filter((e) => e.level === l && !s.attempts[e.id]?.length);
-    if (unseen.length) return unseen[0].id;
+  // 2. Something new, near the learner's level, trying the preferred track first.
+  const tracks = typeMeta(t).tracks.map((x) => x.id);
+  const start = tracks.indexOf(preferredTrack(s, t));
+  const order = tracks.map((_, i) => tracks[(start + i) % tracks.length]);
+  const unseen = (e: Exercise) => !s.attempts[e.id]?.length;
+  for (const tr of order) {
+    const near = pool.filter((e) => trackOf(e) === tr && unseen(e) && (e.level === level || e.level === level - 1))
+      .sort((a, b) => Math.abs(a.level - level) - Math.abs(b.level - level));
+    if (near.length) return near[0].id;
   }
+  for (const l of [level + 1, level - 2, level + 2, level - 3, level + 3]) {
+    for (const tr of order) {
+      const any = pool.filter((e) => e.level === l && trackOf(e) === tr && unseen(e));
+      if (any.length) return any[0].id;
+    }
+  }
+  // 3. Everything has been seen: repeat the one attempted longest ago.
   const atLevel = pool.filter((e) => e.level === level);
   const oldest = [...(atLevel.length ? atLevel : pool)].sort((a, b) => (lastAttempt(s, a.id)?.date || '').localeCompare(lastAttempt(s, b.id)?.date || ''));
   return oldest[0].id;
@@ -166,6 +186,14 @@ export function typeAverages(s: State) {
   return TYPES.map((t) => {
     const v = ALL.filter((e) => e.type === t.id).flatMap((e) => s.attempts[e.id] || []).map((a) => a.score);
     return { type: t, avg: v.length ? v.reduce((a, b) => a + b, 0) / v.length : null, n: v.length };
+  });
+}
+
+// Per concept: the average of the latest score on each linked exercise the learner has tried.
+export function conceptStats(s: State) {
+  return CONCEPTS.map((c) => {
+    const v = ALL.filter((e) => e.concepts?.includes(c.id)).map((e) => lastAttempt(s, e.id)?.score).filter((x) => x != null) as number[];
+    return { concept: c, avg: v.length ? v.reduce((a, b) => a + b, 0) / v.length : null, n: v.length };
   });
 }
 

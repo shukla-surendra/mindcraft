@@ -1,0 +1,268 @@
+[
+{"id":"eng.small-talk","domain":"english","group":"English: phrases","title":"Introductions and small talk",
+"summary":"Short, friendly exchanges that open conversations and build relationships before or around work.",
+"explanation":"Small talk is not about information; it signals friendliness and gives people a comfortable way into a conversation. In professional English it usually follows a simple pattern: greet, ask a light question, answer briefly and return the question, then move to business or close politely. Safe topics include the weekend, travel, the weather, the event you're both at and work in general. Avoid very personal topics with people you don't know well (salary, religion, politics, age, health). Answer questions with a little more than one word, and always ask something back, otherwise the conversation stops.",
+"keyIdeas":["Greet → light question → short answer + question back","Give a bit more than a one-word answer","Ask open questions (How…? What…?) to keep it going","Use a closing phrase to move on politely","Avoid personal or controversial topics with new contacts"],
+"example":"“Hi, I'm Arjun. I don't think we've met.” / “No, I don't think so. I'm Lena, I've just joined the design team.” / “Welcome! How are you finding it so far?” / “Really good, thanks, everyone's been very friendly. How long have you been here?”",
+"phrases":[
+{"use":"Introducing yourself","say":["Hi, I'm… I don't think we've met.","I'm… I work in the finance team.","Nice to meet you. I've heard a lot about your work."]},
+{"use":"Starting a conversation","say":["How's your week going?","Did you have a good weekend?","How are you finding the conference so far?","Have you been here long?"]},
+{"use":"Keeping it going","say":["Oh really? How did that happen?","That sounds great. What was the best part?","What about you?"]},
+{"use":"Moving to business or ending politely","say":["Anyway, shall we get started?","It's been great talking to you. I'd better get back to…","Let's catch up properly later."]}
+],
+"natural":[
+{"stiff":"I am fine, thank you. And you?","natural":"Good, thanks. Busy week, but good. How about you?"},
+{"stiff":"What is your good name?","natural":"Sorry, what was your name again?"},
+{"stiff":"Please tell me about yourself.","natural":"So, what do you do here?"}
+],
+"pitfalls":["One-word answers (“Fine.”) that end the conversation","Asking very personal questions too early","Moving to business abruptly without any transition"],
+"related":["eng.clarifying","eng.meetings","eng.register"],
+"sources":"Michael Swan, Practical English Usage (4th ed., 2016); Cambridge Dictionary usage notes."},
+{"id":"eng.clarifying","domain":"english","group":"English: phrases","title":"Asking for clarification",
+"summary":"Polite ways to say you didn't hear or understand, and to check you've understood correctly.",
+"explanation":"Everyone, including native speakers, needs to ask for repetition or clarification, especially on video calls. Doing it well shows confidence, not weakness. There are three situations: you didn't hear (ask for repetition), you heard but didn't understand (ask for explanation or an example), or you think you understood but want to be sure (check by paraphrasing). Paraphrasing is the most powerful: “So what you're saying is…” both confirms understanding and shows you're listening.",
+"keyIdeas":["Didn't hear → ask for repetition","Didn't understand → ask for explanation or an example","Not sure → check by paraphrasing","Softeners make requests polite: “Sorry…”, “Could you…?”","“What?” alone sounds rude in professional settings"],
+"example":"“Sorry, you cut out for a second there. Could you repeat the last part?” / “When you say ‘phase two’, do you mean the testing phase or the launch?” / “So, just to check I've understood: we're moving the deadline to the 15th, but the budget stays the same?”",
+"phrases":[
+{"use":"You didn't hear","say":["Sorry, I didn't catch that. Could you say it again?","Sorry, you broke up a bit. Could you repeat the last part?","Could you speak up a little? The line isn't great."]},
+{"use":"You didn't understand","say":["Sorry, I'm not sure I follow. Could you explain that another way?","What do you mean by…?","Could you give me an example?"]},
+{"use":"Checking your understanding","say":["So, if I've understood correctly, …","Just to check: are you saying that…?","So what you're saying is… Is that right?"]},
+{"use":"Checking others understood you","say":["Does that make sense?","Is that clear, or shall I go over it again?","Let me know if anything's unclear."]}
+],
+"natural":[
+{"stiff":"What? Repeat.","natural":"Sorry, could you say that again?"},
+{"stiff":"I did not understand your sentence.","natural":"Sorry, I'm not sure I follow."},
+{"stiff":"Do you understand me?","natural":"Does that make sense?"}
+],
+"pitfalls":["Pretending to understand and getting it wrong later","“Do you understand?” can sound like you doubt the listener's ability","Asking so often that you never attempt to work out meaning from context"],
+"related":["eng.small-talk","eng.meetings"],
+"sources":"Cambridge English, Business English resources; Swan, Practical English Usage."},
+{"id":"eng.disagree","domain":"english","group":"English: phrases","title":"Agreeing and disagreeing politely",
+"summary":"Ways to agree, partly agree and disagree that keep the conversation respectful and productive.",
+"explanation":"In professional English, direct disagreement (“You're wrong”, “No, that's not true”) usually sounds aggressive, even if it's common in some other languages and cultures. Speakers soften disagreement by acknowledging the other view first, using “I” statements, adding hedges (“I'm not sure”, “I wonder if”) and asking questions. A very common pattern is “Yes, but…” in a softer form: acknowledge, then add your point. Partial agreement is often the most persuasive position: it shows you've listened. Strong agreement also has natural phrases beyond “I agree”.",
+"keyIdeas":["Acknowledge before you disagree","Use “I” statements and hedges","Partial agreement is often most persuasive","Questions can disagree gently (“Have we considered…?”)","Disagree with the idea, not the person"],
+"example":"“I see what you mean about the cost, but I'm not sure it's the right time. Have we considered waiting until after the audit?”",
+"phrases":[
+{"use":"Agreeing","say":["I completely agree.","That's a good point.","Exactly. That's what I was thinking.","You're absolutely right about…"]},
+{"use":"Partly agreeing","say":["I agree up to a point, but…","That's true, but we also need to think about…","I see what you mean, although…"]},
+{"use":"Disagreeing politely","say":["I'm not sure I agree with that.","I see it a bit differently.","I take your point, but I think…","I'm afraid I don't quite see it that way."]},
+{"use":"Disagreeing with a question","say":["Have we considered…?","What would happen if…?","Is there a risk that…?"]}
+],
+"natural":[
+{"stiff":"You are wrong.","natural":"I'm not sure that's quite right."},
+{"stiff":"I am not agree.","natural":"I don't agree. / I disagree."},
+{"stiff":"Your idea is bad.","natural":"I can see the advantages, but I'm worried about…"}
+],
+"pitfalls":["“I am agree” is incorrect: say “I agree”","Too many softeners can hide your real view; be clear after softening","“With respect…” can sound sarcastic or aggressive in British English"],
+"related":["eng.opinions","eng.meetings","eng.diplomatic","phil.nyaya"],
+"sources":"Swan, Practical English Usage; Cambridge Dictionary; Erin Meyer, The Culture Map (2014), on cultural differences in disagreement."},
+{"id":"eng.requests","domain":"english","group":"English: phrases","title":"Requests and responses",
+"summary":"Asking for things politely, and saying yes, no or not yet without sounding rude.",
+"explanation":"English requests are usually indirect, using questions and modal verbs: “Could you…?”, “Would you mind…?”. The bigger the request, or the more senior the person, the more indirect and softened it becomes. Imperatives (“Send me the file”) can sound like orders, even with “please”. Saying no is also indirect: speakers usually give a reason and, if possible, an alternative. Note that “Would you mind…?” takes a verb ending in -ing, and that the polite answer “No, not at all” means yes, I'll do it.",
+"keyIdeas":["Questions with could, would, can are polite requests","Bigger request or more senior person → more softening","“Would you mind + -ing?”: answer “No, not at all” to say yes","Decline with thanks + reason + alternative","“Please” alone doesn't make an order polite"],
+"example":"“Hi Tom, sorry to bother you. Would you mind taking a look at these figures before the meeting? It'd only take ten minutes.” / “I'd love to help, but I'm on a deadline today. Could I look at them first thing tomorrow?”",
+"phrases":[
+{"use":"Small requests","say":["Could you send me the file?","Can you give me a hand with this?","Would you mind checking this for me?"]},
+{"use":"Bigger or more formal requests","say":["I was wondering if you could…","Would it be possible to…?","I'd really appreciate it if you could…"]},
+{"use":"Saying yes","say":["Sure, no problem.","Of course. When do you need it by?","Happy to help."]},
+{"use":"Saying no or not yet","say":["I'd love to, but I'm afraid I can't today.","I'm a bit stretched at the moment. Could it wait until Thursday?","I'm not the best person for this, but you could try…"]}
+],
+"natural":[
+{"stiff":"Send me the report please.","natural":"Could you send me the report when you have a moment?"},
+{"stiff":"Would you mind to check this?","natural":"Would you mind checking this?"},
+{"stiff":"I cannot do it.","natural":"I'm afraid I can't do it today, but I could…"}
+],
+"pitfalls":["“Would you mind to…” (wrong) instead of “Would you mind + -ing”","Answering “Yes” to “Would you mind…?” when you mean you'll help","Overusing “kindly” in requests, which can sound old-fashioned or demanding in many English-speaking workplaces"],
+"related":["eng.email","eng.modals","eng.register"],
+"sources":"Swan, Practical English Usage (entries on requests and “mind”); Cambridge Dictionary."},
+{"id":"eng.meetings","domain":"english","group":"English: phrases","title":"Meetings: running and taking part",
+"summary":"Phrases for opening a meeting, keeping it on track, interrupting politely, and summarising actions.",
+"explanation":"Meetings follow a predictable shape, and each stage has typical language: opening and stating the purpose, moving through the agenda, inviting contributions, managing time, handling interruptions, and closing with a summary of decisions and actions. Being able to use these phrases smoothly makes you sound confident and in control, whether you're chairing or contributing. Interrupting is normal in English-speaking meetings, but it's usually signalled and softened.",
+"keyIdeas":["Open with the purpose and agenda","Invite quieter people to contribute","Bring the discussion back when it drifts","Signal and soften interruptions","Close with decisions, actions, owners and dates"],
+"example":"“Okay, let's get started. The aim today is to agree the launch date. We've got three items… Priya, could you start us off?” … “Sorry to jump in, but can I just add something here?” … “So, to sum up: we're going with the 15th, Tom will update the plan, and we'll meet again on Friday.”",
+"phrases":[
+{"use":"Opening","say":["Okay, shall we get started?","Thanks for coming. The purpose of today's meeting is to…","We've got three things to cover today."]},
+{"use":"Inviting and managing contributions","say":["What do you think, Sam?","We haven't heard from you yet, Mei. Any thoughts?","Let's hear from someone who hasn't spoken yet."]},
+{"use":"Interrupting politely","say":["Sorry to interrupt, but…","Can I just come in here?","Could I add something quickly?"]},
+{"use":"Keeping on track","say":["I think we're getting a bit off track.","Let's park that and come back to it later.","We've only got ten minutes left, so let's move on."]},
+{"use":"Closing","say":["So, to sum up…","Let's go through the actions.","Who's going to take care of that?","Thanks, everyone. I'll send round the notes."]}
+],
+"natural":[
+{"stiff":"Now we will begin the meeting.","natural":"Okay, shall we get started?"},
+{"stiff":"Stop talking, I want to say something.","natural":"Sorry, can I just come in here?"},
+{"stiff":"The meeting is finished.","natural":"I think that's everything. Thanks, everyone."}
+],
+"pitfalls":["Ending without clear actions and owners","Interrupting without a softener","“Let's discuss about…” (wrong): say “Let's discuss…” or “Let's talk about…”"],
+"related":["eng.disagree","eng.opinions","eng.clarifying","bias.groupthink"],
+"sources":"Cambridge English Business resources; Swan, Practical English Usage (on “discuss”)."},
+{"id":"eng.opinions","domain":"english","group":"English: phrases","title":"Opinions and suggestions",
+"summary":"Giving views with the right level of confidence, and making suggestions people are likely to accept.",
+"explanation":"English speakers signal how confident they are with their choice of words. “I'm convinced that…” is very strong; “I think…” is neutral; “It seems to me that…” or “I might be wrong, but…” is tentative. Matching confidence to your evidence is part of good reasoning as well as good English. Suggestions are usually framed as questions or possibilities rather than instructions: “How about…?”, “Why don't we…?”, “We could…”. Note the grammar: “How about + -ing” and “I suggest (that) we + base verb”, not “I suggest to do”.",
+"keyIdeas":["Choose words that match your confidence","Neutral: I think / In my view","Strong: I'm convinced / I strongly believe","Tentative: It seems to me / I might be wrong, but","Suggestions as questions or possibilities"],
+"example":"“In my view, the second option is stronger, mainly because it's cheaper to reverse. I might be wrong about the timeline, though. Why don't we run a two-week trial first?”",
+"phrases":[
+{"use":"Neutral opinion","say":["I think…","In my view…","As I see it…","From my point of view…"]},
+{"use":"Strong opinion","say":["I'm convinced that…","I strongly believe…","There's no doubt in my mind that…"]},
+{"use":"Tentative opinion","say":["It seems to me that…","I might be wrong, but…","I'm inclined to think…"]},
+{"use":"Suggestions","say":["Why don't we…?","How about trying…?","We could always…","I'd suggest that we…","What if we…?"]}
+],
+"natural":[
+{"stiff":"According to me, this is better.","natural":"In my view, this is better. / I think this is better."},
+{"stiff":"I suggest to postpone the launch.","natural":"I suggest we postpone the launch. / I'd suggest postponing the launch."},
+{"stiff":"How about to try a new supplier?","natural":"How about trying a new supplier?"}
+],
+"pitfalls":["“According to me” is not used in standard English for your own opinion","“I suggest to…” is incorrect","Sounding certain about everything (or nothing)"],
+"related":["eng.disagree","eng.hedging","think.probabilistic"],
+"sources":"Swan, Practical English Usage (entries on “suggest” and “according to”); Cambridge Dictionary."},
+{"id":"eng.email","domain":"english","group":"English: phrases","title":"Email: openings, requests and closings",
+"summary":"Clear, polite professional emails: a purposeful subject, a short opening, the point up front, and a clear next step.",
+"explanation":"Good professional emails are short and easy to act on. The subject line says what the email is about. The opening is brief and friendly, without long formulas. The main point or request comes early, followed by any detail. The email ends with a clear next step and a simple closing. Formality depends on the relationship: “Hi” and “Thanks” are normal with colleagues in many workplaces; “Dear” and “Kind regards” suit more formal or first contacts. Phrases like “Please do the needful” or “Revert back” are common in some varieties of English but can confuse international readers.",
+"keyIdeas":["Specific subject line","Point or request in the first two lines","One topic per email where possible","Clear next step and deadline","Formality matched to the relationship"],
+"example":"Subject: Budget figures needed by Thursday\n\nHi Maria,\n\nCould you send me the Q3 budget figures by Thursday? I need them for the board pack on Friday.\n\nIf anything's still being finalised, just send what you have and flag the gaps.\n\nThanks,\nRahul",
+"phrases":[
+{"use":"Opening","say":["Hi Maria, I hope you're well.","Thanks for your email.","Following up on our call yesterday, …","I'm writing to ask about…"]},
+{"use":"Requesting","say":["Could you please send me…?","Would you be able to…by Friday?","I'd be grateful if you could…"]},
+{"use":"Attachments and information","say":["Please find attached…","I've attached…","Just to let you know, …","For your information, …"]},
+{"use":"Closing","say":["Let me know if you have any questions.","I look forward to hearing from you.","Thanks in advance.","Best regards, / Kind regards, / Thanks,"]}
+],
+"natural":[
+{"stiff":"Please do the needful.","natural":"Could you please take care of this?"},
+{"stiff":"Kindly revert back at the earliest.","natural":"Could you reply when you get a chance? / Could you get back to me by Friday?"},
+{"stiff":"PFA the report.","natural":"I've attached the report."}
+],
+"pitfalls":["Burying the request in the last paragraph","“Revert back” (redundant; and “revert” usually means return to a previous state)","Vague subjects like “Hi” or “Query”"],
+"related":["eng.requests","eng.concision","eng.register"],
+"sources":"Cambridge Dictionary (on “revert”); Swan, Practical English Usage; plain-language writing guidance such as the UK Government Digital Service style guide."},
+{"id":"eng.apologies","domain":"english","group":"English: phrases","title":"Apologising and handling complaints",
+"summary":"Sincere apologies that take responsibility, and calm responses to complaints that move towards a solution.",
+"explanation":"An effective apology names the problem, takes responsibility, says what will happen next and, where relevant, how it won't happen again. Vague or defensive apologies (“Sorry if you were upset”) often make things worse. When handling a complaint, first show you've understood, then apologise for the specific problem, explain briefly without excuses, and offer a solution or a next step with a time. Avoid blaming colleagues or systems in front of the customer.",
+"keyIdeas":["Name the specific problem","Take responsibility without excuses","Explain briefly if useful","Offer a solution or next step with a time","Show empathy before solving"],
+"example":"“I'm really sorry the order arrived late. That's not the standard we aim for. I've arranged next-day delivery for the missing items, and I'll call you on Friday to make sure everything's arrived.”",
+"phrases":[
+{"use":"Apologising","say":["I'm really sorry about…","I apologise for the delay.","That was my mistake, and I'm sorry.","I'm sorry for any inconvenience this has caused."]},
+{"use":"Showing understanding","say":["I completely understand why you're frustrated.","I can see why that would be annoying.","Thank you for letting us know."]},
+{"use":"Offering a solution","say":["What I can do is…","I'll make sure that…by Friday.","Would it help if we…?"]},
+{"use":"Preventing it happening again","say":["We've changed our process so this doesn't happen again.","I'll personally make sure…"]}
+],
+"natural":[
+{"stiff":"Sorry if you feel upset.","natural":"I'm sorry this happened. I understand why you're upset."},
+{"stiff":"It is not our fault, the system had a problem.","natural":"I'm sorry, we had a system problem, and it shouldn't have affected you."},
+{"stiff":"We regret the inconvenience caused to you.","natural":"I'm really sorry for the trouble this has caused."}
+],
+"pitfalls":["Conditional apologies (“sorry if…”) that sound insincere","Long explanations that sound like excuses","Promising what you can't deliver"],
+"related":["eng.email","eng.diplomatic","bias.self-serving"],
+"sources":"Customer service communication guides; Swan, Practical English Usage."},
+{"id":"eng.presenting","domain":"english","group":"English: phrases","title":"Presenting and handling questions",
+"summary":"Signposting phrases that guide an audience through a talk, and calm ways to deal with questions.",
+"explanation":"Listeners can't scroll back, so spoken presentations need much more signposting than writing. Good presenters tell the audience what's coming, mark each transition, highlight key points and summarise at the end. Handling questions well starts with thanking the person and, if useful, rephrasing the question. If you don't know, say so and offer to follow up. If a question is off-topic or very long, acknowledge it and suggest discussing it afterwards.",
+"keyIdeas":["Tell them what's coming (roadmap)","Mark every transition","Highlight the key point explicitly","Summarise and finish with a clear message","Handle questions: thank, clarify, answer briefly, check"],
+"example":"“Today I'll cover three things: where we are, what's gone wrong, and what I'm proposing. … So that's where we are. Let's move on to the problems. … The key point here is… To sum up… Thanks. Happy to take any questions.”",
+"phrases":[
+{"use":"Opening and roadmap","say":["Today I'd like to talk about…","I've divided my talk into three parts.","First, I'll…, then…, and finally…"]},
+{"use":"Transitions","say":["Let's move on to…","That brings me to my next point.","Now let's turn to…","Going back to what I said earlier, …"]},
+{"use":"Highlighting","say":["The key point here is…","What I'd really like you to remember is…","This is important because…"]},
+{"use":"Closing","say":["To sum up, …","So, to recap the main points…","Thanks for listening. I'm happy to take any questions."]},
+{"use":"Handling questions","say":["That's a good question.","If I've understood correctly, you're asking…","I don't have that figure with me, but I'll send it to you after the session.","That's a bit outside today's topic. Could we talk about it afterwards?"]}
+],
+"natural":[
+{"stiff":"Now I will speak about the next slide.","natural":"Let's move on to the numbers."},
+{"stiff":"I do not know the answer.","natural":"I'm not sure, but I'll find out and get back to you."},
+{"stiff":"Any doubts?","natural":"Any questions?"}
+],
+"pitfalls":["“Any doubts?” to mean questions; in standard English a doubt means uncertainty or disbelief","Reading slides aloud","Answering a question you've misunderstood: check first"],
+"related":["eng.signposting","eng.prep","eng.persuading"],
+"sources":"Cambridge Dictionary (on “doubt”); Garr Reynolds, Presentation Zen (3rd ed. 2019)."},
+{"id":"eng.negotiating","domain":"english","group":"English: phrases","title":"Negotiating",
+"summary":"Language for proposals, conditions, concessions and closing a deal, firm on substance and polite in tone.",
+"explanation":"Negotiation language is often conditional and tentative, which keeps options open without committing too early. “We could…if you…” links a concession to something in return. “Would you be prepared to…?” tests flexibility without demanding. Hypothetical forms (“If we were to…, would you…?”) let you explore a deal before committing. When you need to say no, you can be firm and polite at once. Before closing, summarise what has been agreed to avoid misunderstandings.",
+"keyIdeas":["Link concessions to something in return (if…then)","Use hypothetical forms to explore options","Ask questions to understand interests","Be firm on substance, soft in tone","Summarise the agreement before closing"],
+"example":"“We could offer a 5% discount if you were able to commit to a two-year contract.” / “That's an interesting offer. Would you be prepared to extend the payment terms to 60 days?” / “I'm afraid that's as far as we can go on price, but we could look at delivery.”",
+"phrases":[
+{"use":"Proposals","say":["We'd like to propose…","How would you feel about…?","What if we were to…?"]},
+{"use":"Conditions","say":["We could agree to that, provided that…","As long as…, we can…","On condition that…"]},
+{"use":"Concessions and testing flexibility","say":["We might be able to move on price if…","Would you be prepared to…?","Is there any flexibility on…?"]},
+{"use":"Saying no firmly","say":["I'm afraid that's not something we can accept.","That's as far as we can go.","I don't think that would work for us, but…"]},
+{"use":"Closing","say":["So, just to confirm what we've agreed: …","I think we have a deal.","I'll put that in writing and send it over today."]}
+],
+"natural":[
+{"stiff":"Give us a discount.","natural":"Is there any flexibility on price?"},
+{"stiff":"This is our final price, take it or leave it.","natural":"I'm afraid that's the best we can do on price."},
+{"stiff":"If you will sign today, we will give 5%.","natural":"If you sign today, we'll give you 5%. / If you were to sign today, we could offer 5%."}
+],
+"pitfalls":["“If you will sign…” for a condition: use “If you sign…”","Giving concessions without getting anything in return","Leaving without summarising the agreement"],
+"related":["eng.conditionals","eng.modals","eng.persuading"],
+"sources":"Swan, Practical English Usage (on conditionals); Roger Fisher and William Ury, Getting to Yes (1981), on interests and options."},
+{"id":"eng.feedback","domain":"english","group":"English: phrases","title":"Giving and receiving feedback",
+"summary":"Specific, kind and useful feedback, and gracious ways to receive it, even when it hurts.",
+"explanation":"Useful feedback is specific (what exactly happened), describes the effect, and suggests a way forward. One widely taught model is Situation–Behaviour–Impact (SBI): “In yesterday's meeting (situation), you interrupted Mei twice (behaviour), and she stopped contributing (impact).” Language matters: “I noticed…” is neutral; “You always…” is accusatory and usually wrong. When receiving feedback, thank the person, ask questions to understand it, and avoid defending yourself immediately, even if you disagree; you can respond later.",
+"keyIdeas":["Specific behaviour, not personality","Situation–Behaviour–Impact","Describe the effect, then suggest a way forward","Avoid “always” and “never”","Receive: thank, ask, reflect, then respond"],
+"example":"“Can I give you some feedback on the presentation? The structure was really clear, especially the summary slide. One thing I noticed was that the numbers section went quite fast, and a few people looked lost. Next time it might help to pause after each chart.”",
+"phrases":[
+{"use":"Opening","say":["Can I give you some feedback on…?","Have you got a minute? I wanted to talk about…","Would it be useful if I shared a few thoughts?"]},
+{"use":"Positive feedback","say":["I really liked the way you…","What worked particularly well was…","That was really clear, especially…"]},
+{"use":"Constructive feedback","say":["One thing I noticed was…","It might be even better if…","Next time, you could try…","I'm not sure…came across as you intended."]},
+{"use":"Receiving feedback","say":["Thanks, that's really useful.","Could you give me an example?","I hadn't thought of it that way.","Let me think about that."]}
+],
+"natural":[
+{"stiff":"Your presentation was bad.","natural":"The structure worked well, but the data section was hard to follow."},
+{"stiff":"You always interrupt people.","natural":"In today's meeting, you interrupted Sam a couple of times."},
+{"stiff":"No, that is not correct, I did it right.","natural":"Thanks for raising it. Can you tell me more about what you noticed?"}
+],
+"pitfalls":["Feedback about personality (“you're careless”) rather than behaviour","The “feedback sandwich” used so mechanically that the message gets lost","Defending yourself before you've understood the feedback"],
+"related":["eng.diplomatic","bias.fae","eng.disagree"],
+"sources":"The Situation–Behaviour–Impact model from the Center for Creative Leadership; Douglas Stone and Sheila Heen, Thanks for the Feedback (2014)."},
+{"id":"eng.diplomatic","domain":"english","group":"English: phrases","title":"Diplomatic language",
+"summary":"Softening techniques that let you say difficult things clearly without damaging the relationship.",
+"explanation":"Diplomatic English uses a set of softening techniques. Past or continuous forms: “I was wondering…”, “I was hoping…”. Modals: “might”, “could”, “would”. Qualifiers: “a bit”, “slightly”, “not entirely”. Negative questions: “Wouldn't it be better to…?”. Understatement: “not ideal” for bad, “a bit disappointed” for very disappointed. The skill is to soften the tone without hiding the message; over-softened messages can be misunderstood, especially by people from more direct cultures. Understatement is especially common in British English.",
+"keyIdeas":["Past/continuous forms soften requests","Modals and qualifiers reduce force","Understatement signals seriousness politely","Negative questions suggest without ordering","Soften the tone, not the message"],
+"example":"Direct: “Your team missed the deadline and caused us a problem.” Diplomatic: “I'm a bit concerned that the deadline was missed, because it's had a knock-on effect on our launch. Could we talk about how to avoid that next time?”",
+"phrases":[
+{"use":"Softening a request or criticism","say":["I was wondering if…","I'm a little concerned that…","It might be worth considering…","There seems to be a slight problem with…"]},
+{"use":"Understatement","say":["That's not ideal.","I'm not entirely convinced.","It wasn't quite what we expected."]},
+{"use":"Suggesting with questions","say":["Wouldn't it be better to…?","Shouldn't we check with legal first?","Have you thought about…?"]},
+{"use":"Making the message clear after softening","say":["To be clear, we do need this by Friday.","I want to be honest with you about…","This is quite important for us."]}
+],
+"natural":[
+{"stiff":"This is a big mistake.","natural":"I'm not sure this is the right approach."},
+{"stiff":"You must change the plan.","natural":"I think we might need to rethink the plan."},
+{"stiff":"Your report has many errors.","natural":"There seem to be a few errors in the report. Could we go through them?"}
+],
+"pitfalls":["Over-softening until the message disappears","Assuming everyone reads understatement correctly (some cultures read it literally)","Sarcasm disguised as politeness"],
+"related":["eng.disagree","eng.feedback","eng.hedging","eng.register"],
+"sources":"Erin Meyer, The Culture Map (2014); Swan, Practical English Usage (on softening)."},
+{"id":"eng.persuading","domain":"english","group":"English: phrases","title":"Persuading",
+"summary":"Language that builds a case: framing a benefit, giving reasons and evidence, handling objections and asking for a decision.",
+"explanation":"Persuasive English connects your proposal to what the listener cares about. A simple pattern: state the problem or opportunity, propose a solution, give the main benefit for them, support it with evidence, address the obvious objection, and ask for a decision or next step. Rhetorical questions, contrast (“Not…but…”) and the rule of three make points memorable. Persuasion fails when it ignores the listener's concerns or overstates the case.",
+"keyIdeas":["Lead with the listener's interests","Benefits before features","Evidence, not just enthusiasm","Address the objection before it's raised","End with a clear ask"],
+"example":"“We're losing about 10 hours a week to manual reporting. If we automate it, the team gets that time back for client work. Two other teams have done it, and their error rates dropped. I know the set-up cost is a concern, but it pays for itself in about three months. Could we approve a one-month pilot?”",
+"phrases":[
+{"use":"Framing the benefit","say":["This would mean that…","The main advantage for you is…","What this gives us is…"]},
+{"use":"Supporting with evidence","say":["The data shows that…","For example, …","We've already seen this work in…"]},
+{"use":"Handling objections","say":["I know some of you are worried about…","You might be thinking…, but…","That's a fair concern. Here's how we'd handle it…"]},
+{"use":"Asking for a decision","say":["So, can we agree to…?","What I'm asking for today is…","Could we start with a small pilot?"]}
+],
+"natural":[
+{"stiff":"You should accept my proposal because it is very good.","natural":"I think this could save us real time and money. Here's why."},
+{"stiff":"There is no disadvantage.","natural":"The main risk is the set-up cost, and here's how we'd manage it."}
+],
+"pitfalls":["Overclaiming (“this will definitely…”)","Talking only about features, not benefits","No clear ask at the end"],
+"related":["eng.presenting","eng.prep","eng.negotiating","bias.framing"],
+"sources":"Robert Cialdini, Influence (revised ed. 2021); Chip and Dan Heath, Made to Stick (2007)."},
+{"id":"eng.idioms","domain":"english","group":"English: phrases","title":"Business idioms and international English",
+"summary":"Common idioms you'll hear at work, and when to avoid them so international colleagues understand you.",
+"explanation":"Native speakers use many idioms (“on the same page”, “the ball is in your court”). Understanding them helps you follow conversations. But in international teams, idioms, sports metaphors and cultural references often cause confusion. Many non-native speakers find each other easier to understand than native speakers who use lots of idioms. The best approach is to recognise idioms, use a few common ones naturally, and translate them into plain English when your audience is international.",
+"keyIdeas":["Recognise common idioms to follow conversations","Use plain English with international audiences","Avoid sports and culture-specific metaphors","If you use an idiom, check it was understood","Collocations (natural word pairs) matter more than idioms"],
+"example":"“Let's touch base next week and make sure we're on the same page before we move the goalposts” becomes: “Let's talk next week to make sure we agree before we change the targets.”",
+"phrases":[
+{"use":"Common idioms (and plain meanings)","say":["On the same page (= in agreement)","The ball is in your court (= it's your decision or turn)","Back to square one (= starting again)","A ballpark figure (= a rough estimate)","Get the ball rolling (= start)","Touch base (= talk briefly to check in)"]},
+{"use":"Natural collocations","say":["make a decision","take a risk","meet a deadline","raise a concern","reach an agreement","run a meeting"]}
+],
+"natural":[
+{"stiff":"Do a decision.","natural":"Make a decision."},
+{"stiff":"Let's circle back offline to drill down into the low-hanging fruit.","natural":"Let's talk later about the quick wins in more detail."},
+{"stiff":"Catch a deadline.","natural":"Meet a deadline."}
+],
+"pitfalls":["Mixing idioms (“it's not rocket surgery”) unless deliberately joking","Using idioms with people who may not know them","Getting collocations wrong (“do a mistake” instead of “make a mistake”)"],
+"related":["eng.register","eng.word-choice","eng.small-talk"],
+"sources":"Cambridge Dictionary of idioms; research on English as a lingua franca, e.g. Jennifer Jenkins's work."}
+]

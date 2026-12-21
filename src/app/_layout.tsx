@@ -41,6 +41,7 @@ function Nav({ fontsReady }: { fontsReady: boolean }) {
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="exercise/[id]" options={{ title: 'Exercise' }} />
+        <Stack.Screen name="concept/[id]" options={{ title: 'Concept' }} />
       </Stack>
     </ThemeProvider>
   );

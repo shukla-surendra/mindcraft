@@ -2,7 +2,8 @@ import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Platform, ScrollView, ScrollViewInstance, StyleSheet, Text, TextInput, View } from 'react-native';
 import { Btn, Card, Check, H, Label, P, Rating, ScoreBar } from '../../components/ui';
-import { getExercise, LEVELS, typeMeta } from '../../lib/content';
+import { ConceptLinks } from '../../components/concepts';
+import { dimsFor, getExercise, isWritten, LEVELS, trackMeta, trackOf, typeMeta } from '../../lib/content';
 import { Attempt, attemptOn, finishSession, saveAttempt, setDraft, today, todaysSession } from '../../lib/engine';
 import { useStore } from '../../lib/store';
 import { serif, useTheme } from '../../lib/theme';
@@ -43,6 +44,8 @@ function ExerciseView({ id }: { id: string }) {
 
   if (!ex) return <View style={{ padding: 20 }}><P>That exercise doesn’t exist.</P></View>;
   const meta = typeMeta(ex.type);
+  const dims = dimsFor(ex);
+  const talk = !isWritten(ex);
   const over = elapsed > meta.min * 60;
   const top = () => scroll.current?.scrollTo({ y: 0, animated: true });
 
@@ -66,7 +69,7 @@ function ExerciseView({ id }: { id: string }) {
 
   const nextId = inSession ? ses!.ids.find((x) => x !== id && !attemptOn(state, x, date)) : undefined;
   const fIdx = replies.length;
-  const allRated = meta.dims.every((d) => ratings[d] != null);
+  const allRated = dims.every((d) => ratings[d] != null);
   const view: Attempt | undefined = phase === 'result' ? attemptOn(state, id, date) : undefined;
 
   return (
@@ -74,7 +77,7 @@ function ExerciseView({ id }: { id: string }) {
       <Stack.Screen options={{ title: `${ex.type} · ${meta.name}` }} />
       <ScrollView ref={scroll} contentContainerStyle={st.page} keyboardShouldPersistTaps="handled">
         <View style={st.kicker}>
-          <Text style={{ color: t.mut, fontSize: 14 }}>{meta.long} · {ex.level ? `Level ${ex.level} ${LEVELS[ex.level - 1].name}` : 'Every level'}</Text>
+          <Text style={{ color: t.mut, fontSize: 14 }}>{meta.long}{trackOf(ex) !== 'core' ? ` · ${trackMeta(ex.type, trackOf(ex)).name}` : ''} · {ex.level ? `Level ${ex.level} ${LEVELS[ex.level - 1].name}` : 'Every level'}</Text>
           {phase === 'answer' ? (
             <Text style={{ color: over ? t.acc : t.ink, fontWeight: '700', fontVariant: ['tabular-nums'] }} onPress={() => setRunning(!running)}>
               {mmss(elapsed)} / {meta.min}:00 {running ? '❚❚' : '▶'}
@@ -90,8 +93,8 @@ function ExerciseView({ id }: { id: string }) {
 
         {phase === 'answer' ? (
           <View style={{ marginTop: 20 }}>
-            <Label color={t.ink}>{ex.type === 'D' ? 'Your talk, in one pass' : 'Your answer'}</Label>
-            {ex.type === 'D' ? <P muted size={14} style={{ marginBottom: 8 }}>Tip: use your keyboard’s microphone to dictate. Speak for 2 to 3 minutes without stopping to edit.</P> : null}
+            <Label color={t.ink}>{talk ? 'Your talk, in one pass' : 'Your answer'}</Label>
+            {talk ? <P muted size={14} style={{ marginBottom: 8 }}>Tip: use your keyboard’s microphone to dictate. Speak for 2 to 3 minutes without stopping to edit.</P> : null}
             <TextInput value={answer} onChangeText={onType} multiline placeholder="Think it through, then write. No hints until you've tried." placeholderTextColor={t.mut}
               style={[st.input, { color: t.ink, borderColor: t.line, backgroundColor: t.card }]} textAlignVertical="top" />
             <View style={st.bar}>
@@ -123,7 +126,7 @@ function ExerciseView({ id }: { id: string }) {
             <View>
               <H size={24}>Rate yourself honestly</H>
               <P muted style={{ marginTop: 4 }}>7 is genuinely good. Save 9 and 10 for answers an expert would admire. Don’t reward yourself for confidence.</P>
-              {meta.dims.map((d) => (
+              {dims.map((d) => (
                 <View key={d} style={{ marginTop: 14 }}>
                   <Label color={t.ink}>{d}{ratings[d] ? ` · ${ratings[d]}` : ''}</Label>
                   <Rating value={ratings[d]} onChange={(v) => setRatings((r) => ({ ...r, [d]: v }))} />
@@ -168,7 +171,7 @@ function ExerciseView({ id }: { id: string }) {
             </Card>
             <Card>
               <Label>Rubric</Label>
-              {meta.dims.map((d) => (
+              {dims.map((d) => (
                 <View key={d} style={st.dim}>
                   <Text style={{ color: t.ink, width: 170, fontSize: 14 }}>{d}</Text>
                   <ScoreBar value={view.ratings[d]} />
@@ -182,10 +185,17 @@ function ExerciseView({ id }: { id: string }) {
                 <P key={i} size={15} style={{ marginBottom: 6, color: view.covered.includes(i) ? t.ink : t.acc }}>{view.covered.includes(i) ? '✓ ' : '✗ '}{k}</P>
               ))}
             </Card>
+            {ex.model ? (
+              <Card>
+                <Label>Model answer</Label>
+                <P>{ex.model}</P>
+              </Card>
+            ) : null}
             <Card soft>
               <H size={22}>Coach’s analysis</H>
               <P style={{ marginTop: 8 }}>{ex.analysis}</P>
             </Card>
+            <ConceptLinks ids={ex.concepts} />
             <Card>
               <Label>Your answer · {words(view.answer)} words · {mmss(view.elapsed)}</Label>
               <P>{view.answer}</P>

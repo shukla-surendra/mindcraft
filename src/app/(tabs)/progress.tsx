@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { Btn, Card, H, Label, P, ScoreBar } from '../../components/ui';
 import { getExercise, LEVELS } from '../../lib/content';
-import { dimensionAverages, displayStreak, fmtDate, sessionAvg, setLevel, today, typeAverages } from '../../lib/engine';
+import { conceptStats, dimensionAverages, displayStreak, fmtDate, sessionAvg, setLevel, today, typeAverages } from '../../lib/engine';
 import { useStore } from '../../lib/store';
 import { serif, useTheme } from '../../lib/theme';
 
@@ -13,6 +13,7 @@ export default function Progress() {
   const [confirm, setConfirm] = useState(false);
   const L = state.level;
   const dims = dimensionAverages(state).filter((d) => d.avg < 6.5).slice(0, 6);
+  const weak = conceptStats(state).filter((x) => x.avg != null && x.avg < 6.5).sort((a, b) => a.avg! - b.avg!).slice(0, 6);
   const types = typeAverages(state);
   const done = state.sessions.filter((s) => s.done);
   const queue = Object.entries(state.review).sort((a, b) => a[1].due.localeCompare(b[1].due));
@@ -65,6 +66,19 @@ export default function Progress() {
               <Text style={{ color: t.acc, fontWeight: '700' }}>{d.avg.toFixed(1)}</Text>
             </View>
           )) : <P muted size={15}>Nothing below 6.5 yet. Complete a few exercises and your weak spots will show here.</P>}
+        </View>
+      </Card>
+
+      <Card>
+        <H size={22}>Concepts to revisit</H>
+        <P muted size={14} style={{ marginTop: 2 }}>Concepts where your linked exercises average below 6.5. Tap one to read the card again.</P>
+        <View style={{ marginTop: 10, gap: 10 }}>
+          {weak.length ? weak.map(({ concept: c, avg }) => (
+            <Pressable key={c.id} onPress={() => router.push(`/concept/${c.id}`)} accessibilityRole="link" style={st.row}>
+              <Text style={{ color: t.bar, flex: 1, fontSize: 15, fontWeight: '600' }}>{c.title}</Text>
+              <Text style={{ color: t.acc, fontWeight: '700' }}>{avg!.toFixed(1)}</Text>
+            </Pressable>
+          )) : <P muted size={15}>No weak concepts yet. They appear once you’ve tried exercises linked to them.</P>}
         </View>
       </Card>
 
