@@ -30,6 +30,16 @@
     "scheme": "mindcraft",
     "experiments": {
       "typedRoutes": false
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "32eb3a7b-c90b-41ee-b5cb-c11af8a40db5"
+      }
     }
   }
 }
