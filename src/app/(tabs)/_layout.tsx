@@ -24,6 +24,7 @@ export default function TabsLayout() {
       }}
     >
       <Tabs.Screen name="index" options={{ title: 'Today', headerShown: false, tabBarIcon: icon('flash', 'flash-outline') }} />
+      <Tabs.Screen name="english" options={{ title: 'English', tabBarIcon: icon('chatbubbles', 'chatbubbles-outline') }} />
       <Tabs.Screen name="progress" options={{ title: 'Progress', tabBarIcon: icon('stats-chart', 'stats-chart-outline') }} />
       <Tabs.Screen name="library" options={{ title: 'Library', tabBarIcon: icon('library', 'library-outline') }} />
     </Tabs>

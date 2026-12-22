@@ -1,0 +1,555 @@
+[
+ {
+  "id": "EP-1-1",
+  "type": "E",
+  "track": "projects",
+  "level": 1,
+  "title": "Same date, more rooms",
+  "focus": "the triple constraint",
+  "concepts": [
+   "proj.constraints",
+   "com.assertive"
+  ],
+  "scenario": "You manage the renovation of a primary school. The plan: four classrooms, ready on 1 September, for 200,000. In May the head teacher says: “Good news! We'd like six classrooms. Same date, and I'm afraid there's no more money.”",
+  "tasks": [
+   "What is fixed, and what might be flexible? What would you ask?",
+   "If you simply say yes, what will probably suffer?",
+   "List at least three real options with their costs.",
+   "Write your reply to the head teacher."
+  ],
+  "keyPoints": [
+   "Identified scope, time and cost, and that scope grew by half",
+   "Named quality, safety or staff exhaustion as what gives way silently",
+   "Asked why six rooms are needed (more pupils? a grant?)",
+   "Offered at least three options (later date, more money, four now and two later, a simpler finish)",
+   "Wrote a reply that presents a choice, not a refusal",
+   "Said who must decide"
+  ],
+  "followups": [
+   "What if the head answers, “You're the expert, find a way”?",
+   "Which option would you recommend, and why?",
+   "When is “just make it happen” a reasonable thing to say?"
+  ],
+  "analysis": "A yes here isn't generous. It moves the problem to August, when there will be fewer ways to solve it. Start with the reason. If thirty more pupils are arriving, six rooms are essential and the date or budget must move. If the head simply likes the idea, four may do. A good reply: “I can see why six would help. With the current money and date, I can finish four properly. We could open four in September and two in January, or do all six by November with about 80,000 more. Which would suit the school best?” The figures would need checking, but the form is right: it respects the goal, names the trade-off and leaves the decision with the person who owns it."
+ },
+ {
+  "id": "EP-1-2",
+  "type": "E",
+  "track": "projects",
+  "level": 1,
+  "title": "The dull weekly call",
+  "focus": "understanding a rule before removing it",
+  "concepts": [
+   "proj.fence",
+   "think.second-order"
+  ],
+  "scenario": "You are the new manager of three community clinics. Every Monday the clinics hold a 45-minute call. It is boring, half of the people say nothing and no one remembers who started it. You'd like to cancel it, and everyone under thirty agrees with you. One older nurse says only, “We used to have trouble before that call.”",
+  "tasks": [
+   "What might the call be doing that isn't obvious?",
+   "What is the nurse's remark worth?",
+   "How would you find out the call's purpose in one week?",
+   "Choose: cancel, keep, change or test. Justify it."
+  ],
+  "keyPoints": [
+   "Suggested at least two hidden functions (sharing supplies, noticing patterns, support for isolated staff)",
+   "Followed up the nurse's remark with a question",
+   "Didn't assume that old means useful, or useless",
+   "Proposed a cheap test, such as pausing for three weeks and watching for specific problems",
+   "Decided and gave reasons",
+   "Considered meeting the purpose in a cheaper way"
+  ],
+  "followups": [
+   "What would you watch for during a pause?",
+   "How long should a rule survive if no one can explain it?",
+   "Which rule in your own life have you never questioned?"
+  ],
+  "analysis": "The nurse has offered the only piece of history in the room, so ask: “What kind of trouble?” Perhaps two clinics ran out of a vaccine on the same day because no one compared stock. If that's the function, a shared list might do it in five minutes. Perhaps the trouble ended years ago and the call can go. Not knowing the purpose is a reason to ask, not a reason to keep it for ever. A sensible plan: ask three people this week, pause the call for three weeks, watch for shortages and surprises, then decide. That's quick and can be reversed. The common mistake is treating “I see no reason for it” as if it meant “there is no reason for it”."
+ },
+ {
+  "id": "EP-1-3",
+  "type": "E",
+  "track": "projects",
+  "level": 1,
+  "title": "Six days, or fourteen?",
+  "focus": "estimates as ranges",
+  "concepts": [
+   "proj.estimation",
+   "bias.anchoring",
+   "think.base-rates"
+  ],
+  "scenario": "A client asks how long a translation will take. You think: 4 days if all goes well, most likely 6, but 14 if the technical terms need checking with their engineers.\n\nYour colleague says, “Tell them six. They hate uncertainty.” The last three similar jobs took 7, 9 and 8 days.",
+  "tasks": [
+   "Work out the weighted estimate: (O + 4M + P) ÷ 6.",
+   "What do the last three jobs suggest about your “most likely”?",
+   "Assess your colleague's advice.",
+   "Write what you'd tell the client in two or three sentences."
+  ],
+  "keyPoints": [
+   "Calculated 7 days: (4 + 24 + 14) ÷ 6",
+   "Noticed that past jobs averaged 8 days, more than both 6 and 7",
+   "Adjusted the estimate towards the record",
+   "Saw that “six” would be taken as a promise",
+   "Gave the client a range or a safe date, and named what drives it",
+   "Suggested an action that reduces the risk (for example, a named engineer to answer questions)"
+  ],
+  "followups": [
+   "What if a competitor promises five days?",
+   "What is the difference between a forecast, a target and a commitment?",
+   "Why do we repeat optimistic estimates even when we have records?"
+  ],
+  "analysis": "The formula gives 7: 4 + 24 + 14 = 42, divided by 6. But the best evidence isn't in the formula. The last three jobs took 8 days on average and none took six, so your “most likely” is probably hopeful. Your colleague is right that clients dislike uncertainty, but they dislike surprises more. Try: “Plan for eight working days. It could be sooner. The main risk is technical terms, so if you can give me one engineer to answer questions within a day, I can be confident about eight.” That turns uncertainty into something the client can influence. The name for this habit is taking the outside view: before trusting your story about this case, look at what happened in cases like it."
+ },
+ {
+  "id": "EP-1-4",
+  "type": "E",
+  "track": "projects",
+  "level": 1,
+  "title": "Crisis meetings every day",
+  "focus": "true and false urgency",
+  "concepts": [
+   "proj.urgency",
+   "think.systems"
+  ],
+  "scenario": "Sales at a bookshop have fallen 20%. The owner holds a crisis meeting every morning. There are new posters, a new logo and long working days. After five weeks, sales have fallen by another 4%. Everyone is exhausted.\n\nNobody has yet asked a customer who stopped coming why they stopped.",
+  "tasks": [
+   "What shows that there is energy? What shows that there is progress?",
+   "What feeling seems to be driving the activity?",
+   "Which three things would you stop?",
+   "Which one thing would you do tomorrow, and what would you hope to learn?"
+  ],
+  "keyPoints": [
+   "Separated activity from progress",
+   "Suggested anxiety as a likely driver, and presented it as an interpretation",
+   "Stopped some low-value work before adding more",
+   "Put learning from lost customers near the top",
+   "Defined a small number of priorities, or one weekly measure",
+   "Recognised the danger of exhaustion"
+  ],
+  "followups": [
+   "What if former customers say, “We just buy online now”?",
+   "How would you tell the owner without humiliating them?",
+   "When have you been busy to avoid a frightening question?"
+  ],
+  "analysis": "Everything here moves except the understanding of the problem. Posters and a logo are answers to a question no one has asked. That often happens when people are frightened: action brings relief, and finding out might bring bad news. The first useful step costs almost nothing: call fifteen people who used to come and don't now. If they moved to online shopping, a logo is irrelevant and events or advice might matter. If the shop is hard to park at, it's something else again. To protect everyone's energy, replace the daily meeting with two a week and one question: “What did we learn about why customers leave?” Urgency is a good thing when it is steady and aimed. This isn't aimed at anything yet."
+ },
+ {
+  "id": "EP-2-1",
+  "type": "E",
+  "track": "projects",
+  "level": 2,
+  "title": "Approved by everyone who doesn't use it",
+  "focus": "mapping stakeholders",
+  "concepts": [
+   "proj.stakeholders",
+   "off.role-clarity"
+  ],
+  "scenario": "A hospital group buys a new appointment system. The directors, finance and the IT department all approve it. Four weeks after the launch, waiting times are up by 25%. Receptionists have gone back to paper lists and type everything in at night.\n\nThe IT director says: “They were told about it in the newsletter.”",
+  "tasks": [
+   "List the people affected: who had power, who did the work, who bore the cost?",
+   "What did the receptionists probably know that the directors didn't?",
+   "Is going back to paper resistance or information?",
+   "What would you do in the next week, and what would you have done six months ago?"
+  ],
+  "keyPoints": [
+   "Named receptionists and patients as highly affected with little influence",
+   "Separated informing people from consulting them",
+   "Treated the paper lists as evidence about the design",
+   "Gave a short-term step that starts by watching the work",
+   "Gave an earlier step, such as a trial at one clinic with receptionists testing it",
+   "Avoided blaming receptionists or IT alone"
+  ],
+  "followups": [
+   "What are the arguments for not consulting everyone?",
+   "Who might have warned the directors, and why didn't they?",
+   "How would you win back the receptionists' trust?"
+  ],
+  "analysis": "The project had support from everyone who could say yes and nothing from those who had to say it forty times an hour. The newsletter informed them. It asked nothing. Paper lists are not stubbornness: people who type everything twice at night are working hard to keep the clinic running, and they are showing you exactly where the system fails. This week, sit at a desk for two mornings and write down each point at which someone reaches for the paper. Fix the worst three, with two receptionists choosing them. Six months ago, one clinic and a one-month trial would have found the same faults with fewer patients waiting. Consulting everyone about everything is slow, but consulting those who'll use the thing every day is rarely the part to save."
+ },
+ {
+  "id": "EP-2-2",
+  "type": "E",
+  "track": "projects",
+  "level": 2,
+  "title": "The bags that wouldn't move",
+  "focus": "Denver airport: new technology, fixed promises",
+  "concepts": [
+   "proj.risk-first",
+   "proj.change-control",
+   "think.base-rates"
+  ],
+  "scenario": "In the early 1990s Denver planned a new airport with a highly automated baggage system, serving the whole airport on a scale never tried before. The city promised an opening date and allowed the builder only about two years. During the work, airlines asked for changes. The system jammed and damaged bags in tests.\n\nThe airport opened 16 months late, with a conventional system added as a backup. In 2005 the last airline using the automated one gave it up.",
+  "tasks": [
+   "What was the hardest unknown, and when was it treated as one?",
+   "Why is a firm public date risky for untried technology? Risky for whom?",
+   "The airlines' changes are often blamed. Were they the cause?",
+   "Knowing only what was known at the start, what would you have recommended?",
+   "How can you avoid hindsight bias in your answer?"
+  ],
+  "keyPoints": [
+   "Identified the untested scale and complexity of the automation as the hardest unknown",
+   "Explained how a fixed date on unknown work encourages optimism and leaves no room for learning",
+   "Saw the changes as a contributing cause and asked why users came in so late",
+   "Recommended a step such as a trial in one building, or a conventional backup from the beginning",
+   "Limited the judgment to information available then",
+   "Asked how often similar first-of-a-kind systems had been delivered on time"
+  ],
+  "followups": [
+   "When is it right to be the first to try something?",
+   "What would have persuaded the city to spend money on a backup before the failure?",
+   "What is the riskiest part of a plan you have now?"
+  ],
+  "analysis": "A new airport needs bags to move on the first day, and that depended on something nobody had done at this scale. The plan handled it like an ordinary installation. Announcing a date didn't remove the uncertainty; it only removed the time to deal with it. The changes hurt, but airlines are the users of a baggage system: meeting their needs late is a sign that they were consulted late. A fair recommendation, without hindsight, needs no knowledge of the failure. “It has never been done at this scale” was known at the start. That alone justifies a trial in one hall and a plain system in reserve. Such a backup looks wasteful until it's needed, and Denver had to build one anyway, in a hurry and with the airport closed."
+ },
+ {
+  "id": "EP-2-3",
+  "type": "E",
+  "track": "projects",
+  "level": 2,
+  "title": "Is the bakery beautiful or doomed?",
+  "focus": "Porter's five forces",
+  "concepts": [
+   "proj.five-forces",
+   "bias.framing"
+  ],
+  "scenario": "Your cousin wants to open a bakery in a pleasant suburb. “There's only one other bakery,” she says, “so there's hardly any competition.”\n\nYou learn that a supermarket opened a bread counter last year, that one landlord owns all the good shops, that a coffee chain would like a daily order of 300 pastries at a low price, and that anyone with an oven and a licence can start.",
+  "tasks": [
+   "Apply the five forces. Give one line for each.",
+   "Which force will take most of the profit? Defend your choice.",
+   "What is good and bad about the coffee chain's order?",
+   "What would make this bakery a good idea anyway?",
+   "Give your cousin your advice in three sentences."
+  ],
+  "keyPoints": [
+   "Covered all five: rivals, new entrants, substitutes, buyers and suppliers",
+   "Ranked the forces instead of only listing them",
+   "Saw the chain's order as both steady income and dependence on a powerful buyer",
+   "Counted the landlord as a powerful supplier",
+   "Looked for a position that softens the forces (e.g. special bread, a loyal local public, a long lease)",
+   "Ended with advice, not only analysis"
+  ],
+  "followups": [
+   "What is missing from this model?",
+   "What fact would you check first?",
+   "Your cousin says she'd be happy to earn little. Does that change the analysis?"
+  ],
+  "analysis": "Your cousin counts bakeries. Her customers count ways to get bread. Direct rivalry is low, but the supermarket is a strong substitute, entry is easy, and the landlord can raise the rent as soon as she succeeds, which makes the landlord a good candidate for the force that takes the profit. The chain's order pays the bills in the first year, but if it becomes 60% of sales, the chain sets the price. None of this means no. A bakery that sells what a supermarket can't, with a long lease signed before it's popular, can do well in a hard industry. Advice: “Sign nothing until you have a five-year lease with a limit on rent rises. Keep the chain below a third of your sales. And find out what people here would cross the road for.”"
+ },
+ {
+  "id": "EP-2-4",
+  "type": "E",
+  "track": "projects",
+  "level": 2,
+  "title": "While you're at it…",
+  "focus": "scope creep from a powerful person",
+  "concepts": [
+   "proj.change-control",
+   "off.escalation",
+   "com.assertive"
+  ],
+  "scenario": "You are organising a one-day conference for 100 people. Since March, the chairwoman has suggested a dinner, a second room, a printed book of papers and live video. Each time you said, “Sure, we'll see what we can do.” None is in the plan.\n\nIt's six weeks to the day. Your two assistants are working weekends. The chairwoman has just written: “Could we also invite the students?”",
+  "tasks": [
+   "How did this happen? Include your own part.",
+   "What is the total effect of the changes, and who knows it?",
+   "Which requests might really be worth doing?",
+   "Write your reply. It should be short, and it should not sound like a complaint.",
+   "What will you do differently next time?"
+  ],
+  "keyPoints": [
+   "Recognised that vague yeses made the additions seem free",
+   "Added up the effect in time, money and people",
+   "Judged the requests on their value, not only as a nuisance",
+   "Wrote a reply that lists the changes and asks for a choice or priorities",
+   "Acknowledged the chairwoman's right to decide",
+   "Proposed a simple system: a list with cost, owner and decision"
+  ],
+  "followups": [
+   "What if she says, “All of them are important”?",
+   "How do you raise your assistants' weekends without using guilt?",
+   "Why is it harder to say this in week 20 than in week 2?"
+  ],
+  "analysis": "“We'll see what we can do” meant “probably not” to you and “yes” to her. She isn't unreasonable: no one has ever told her what an idea costs. The students may even be the best idea on the list. So don't defend yourself or apologise at length. Show the whole picture once: “I like the idea of the students. Since March we've added a dinner, a second room, a book and video. With six weeks and three people, we can do two of these five well. My choice would be the students and the video. Which two matter most to you?” It's respectful and hands her a real decision. Next time, answer the first “while you're at it” with a cost and a date, when it is still a small conversation."
+ },
+ {
+  "id": "EP-3-1",
+  "type": "E",
+  "track": "projects",
+  "level": 3,
+  "title": "A roof nobody could build",
+  "focus": "Sydney Opera House",
+  "concepts": [
+   "proj.last-moment",
+   "proj.risk-first",
+   "bias.hindsight",
+   "bias.sunk-cost"
+  ],
+  "scenario": "Work on the Sydney Opera House began in 1959, before the design was complete and before anyone knew how to build its famous shells. The state premier pushed for an early start, before politics or public opinion could stop the project. The estimate was 7 million Australian dollars. It opened in 1973, ten years late, at 102 million. The architect, Jørn Utzon, had resigned in 1966 after a dispute with the government.\n\nToday it's a World Heritage site and one of the most admired buildings in the world.",
+  "tasks": [
+   "Was starting early a mistake? Give the strongest case on each side.",
+   "By which standard should we judge the project: plan, value, or something else?",
+   "What does “an irreversible start” do to later decisions?",
+   "“It was worth it in the end.” What is wrong with using this to defend the next project?",
+   "What rule would you take from this case?"
+  ],
+  "keyPoints": [
+   "Gave a serious argument for starting (it might never have been built)",
+   "Gave a serious argument against (rework, conflict, loss of the architect)",
+   "Separated project success from the value of the result",
+   "Linked an early start with sunk cost or loss of choice",
+   "Recognised survivorship: we remember the overspent masterpiece, not the overspent failures",
+   "Formed a rule with conditions, not a slogan"
+  ],
+  "followups": [
+   "Who paid, and who benefited? Does that affect your judgment?",
+   "Would an honest estimate have been approved? If not, was the low one justified?",
+   "What have you started early so that you couldn't back out?"
+  ],
+  "analysis": "The premier may have been right that a cautious process would have killed the building, and we'd all be poorer for it. But starting before the design was ready also meant technical problems that had to be solved during the work, years of conflict and the loss of the architect, and the interiors suffered. Both are true because they answer different questions: Was it well managed? (No.) Is it valuable? (Enormously.) The dangerous step is from one building to a policy. For each overspent masterpiece there are many overspent buildings that nobody visits, and their defenders also said that vision has no price. An irreversible start is a way of taking a choice from those who come later, including the choice to stop. A possible rule: use a trick like that only if you would be willing to describe it openly to the people paying for it."
+ },
+ {
+  "id": "EP-3-2",
+  "type": "E",
+  "track": "projects",
+  "level": 3,
+  "title": "Two versions of the same tool",
+  "focus": "Airbus A380: failure at the joins",
+  "concepts": [
+   "proj.integration",
+   "off.status",
+   "think.systems"
+  ],
+  "scenario": "Parts of the Airbus A380 were designed at sites in several countries. The aircraft has hundreds of kilometres of wiring. The German site used an older version of the design software than the French site, and design data didn't transfer correctly between them. When wiring from Hamburg reached the assembly hall in Toulouse, much of it didn't fit.\n\nDeliveries slipped by about two years, the cost ran to billions of euros and senior executives left.",
+  "tasks": [
+   "No team built its part “wrong”. So what exactly failed?",
+   "Why was it found so late? Give at least two reasons, one human.",
+   "People at one site may have noticed. Why might nobody have said so loudly?",
+   "Design three checks that would have found it earlier, and rank them by cost.",
+   "Where could the same failure happen in an organisation without engineers?"
+  ],
+  "keyPoints": [
+   "Placed the failure in the connection and shared standards, not in one team",
+   "Said that the first real test of the whole came at the end",
+   "Suggested human reasons: local pride, fear of delay, belief that someone else knew",
+   "Proposed cheap early checks (e.g. exchange and join one sample section)",
+   "Considered who owned the joins between sites",
+   "Transferred the idea to another field"
+  ],
+  "followups": [
+   "Is it always right to force every site to use the same tool?",
+   "How would you reward someone who reports a problem that isn't theirs?",
+   "What do two groups you belong to define differently?"
+  ],
+  "analysis": "Each site could honestly report that its work was going well. The defect lived between them, in a place no report covered. It was found late because joining came last, and perhaps because an awkward question, “Are we using the same version?”, sounded either too basic or too political between proud national sites. (That last part is a guess; the public record is clearer on the software than on the silence.) The cheapest check is a question in the first month. The next is to send one small, real section through the whole process and see if it fits. The most expensive is a full trial assembly. Forcing one tool on all is not the only answer, but somebody must own the join. Three authors who define the key term differently have built the same aircraft."
+ },
+ {
+  "id": "EP-3-3",
+  "type": "E",
+  "track": "projects",
+  "level": 3,
+  "title": "The clever invention with no owner",
+  "focus": "VRIO and implementation",
+  "concepts": [
+   "proj.vrio",
+   "proj.stakeholders",
+   "bias.confirmation"
+  ],
+  "scenario": "A textile firm has invented a cloth that stays cool in the heat. Tests are excellent, rivals have nothing like it and a patent protects it. Consultants recommend launching sportswear. A year later nothing has happened.\n\nYou find out that sales staff earn commission only on existing products, that the factory manager thinks it will disturb his most efficient line, and that the head of research was never asked who should lead it.",
+  "tasks": [
+   "Test the cloth with VRIO: value, rarity, imitability, organisation.",
+   "The consultants' analysis was correct. In what sense did it fail?",
+   "Map the people: who can approve, who must act, who can quietly stop it?",
+   "What would you change first? Remember that you can't change everything.",
+   "How might your own enthusiasm for the cloth mislead you?"
+  ],
+  "keyPoints": [
+   "Passed the cloth on the first three questions, with some caution about value (tests aren't customers)",
+   "Found the failure in organisation",
+   "Explained that the resistance is rational given pay and targets",
+   "Separated the right answer from an answer people can carry out",
+   "Chose a first step, such as naming a leader with a budget, or changing commission",
+   "Challenged own enthusiasm (e.g. no evidence yet that customers will pay)"
+  ],
+  "followups": [
+   "What would persuade the factory manager? What does he know that you don't?",
+   "Should the firm sell the patent instead?",
+   "Apply VRIO to one of your own skills. Where does it fail?"
+  ],
+  "analysis": "The cloth passes on rarity and, while the patent holds, on imitability. Value is likely but unproved: a laboratory test isn't a purchase. It fails on organisation. Nobody owns it, sales staff lose money by spending time on it and the factory manager loses his best numbers. None of them is being difficult; each is doing what the firm pays for. The consultants answered “What should we do?” and nobody answered “Who will do it, and why would they?” If you can change only one thing, give one person the job, a small budget and a separate line for a trial run of 2,000 shirts. That protects the factory's figures and tests the value at the same time. If the shirts don't sell, you'll be glad that you didn't reorganise the company for them."
+ },
+ {
+  "id": "EP-3-4",
+  "type": "E",
+  "track": "projects",
+  "level": 3,
+  "title": "Halfway through the year, halfway through the money",
+  "focus": "reading progress honestly",
+  "concepts": [
+   "proj.evm",
+   "off.status",
+   "proj.estimation"
+  ],
+  "scenario": "A charity is building a training centre with a budget of 200,000 over twelve months. After six months, the director tells the trustees: “We're halfway through the year and have spent 110,000, so we're only slightly over.”\n\nBy now, work worth 100,000 should have been finished. The site manager says that the finished work is worth 80,000.",
+  "tasks": [
+   "Find PV, EV and AC.",
+   "Calculate schedule performance (EV ÷ PV) and cost performance (EV ÷ AC).",
+   "If cost performance doesn't change, what will the centre cost in total?",
+   "What is misleading in the director's sentence, even though each part is true?",
+   "Write three sentences to the trustees that are honest and calm."
+  ],
+  "keyPoints": [
+   "PV = 100,000, EV = 80,000, AC = 110,000",
+   "Schedule performance 0.80, cost performance about 0.73",
+   "Forecast of about 275,000 (200,000 ÷ 0.727)",
+   "Saw that spending was compared with time and not with finished work",
+   "Said that the forecast assumes the present rate continues, and that it may not",
+   "Wrote a message that includes the bad news, a cause or next step, and a date for the decision"
+  ],
+  "followups": [
+   "What questions would you ask before you trust the 80,000?",
+   "What if most of the extra cost was a single early accident?",
+   "Why might the director have chosen that sentence?"
+  ],
+  "analysis": "PV is 100,000, EV 80,000 and AC 110,000. So 80 ÷ 100 = 0.80: the work is a fifth behind. And 80 ÷ 110 = 0.727: each unit spent has bought about 73 cents' worth of work. If that continues, the total is 200,000 ÷ 0.727, about 275,000. The director's facts are right, and they're the wrong facts: money and time have both gone, but nobody mentioned the building. The forecast isn't destiny. If a flood in month two caused the overspend, the rest may go to plan. To the trustees: “The finished work is worth 80,000 and has cost 110,000, so at this rate the centre would cost about 275,000. Most of the gap comes from [cause]. On the 12th I'll bring you three choices: a smaller building, more money or a pause.”"
+ },
+ {
+  "id": "EP-4-1",
+  "type": "E",
+  "track": "projects",
+  "level": 4,
+  "title": "Who should carry the risk?",
+  "focus": "Heathrow Terminal 5: a success with a second half",
+  "concepts": [
+   "proj.incentives",
+   "proj.risk-first",
+   "bias.survivorship"
+  ],
+  "scenario": "Before building Terminal 5, Heathrow's owner studied other big projects and concluded that, run in the usual way, this one would probably be late and far over budget. It decided to hold most of the risk itself, pay contractors their real costs plus an agreed profit, and reward joint problem-solving. Construction of the project, worth about 4.3 billion pounds, finished on time and on budget.\n\nThen it opened, in March 2008. Staff didn't know the building well enough, the baggage system failed, and hundreds of flights were cancelled in the first days.",
+  "tasks": [
+   "Explain how the agreement changed what it was sensible for a contractor to do on a bad day.",
+   "Why might other clients refuse to copy it?",
+   "Was T5 a success? Say what you are measuring.",
+   "How could a project so good at managing risk miss the risk of opening day?",
+   "What would you copy, and under which conditions?"
+  ],
+  "keyPoints": [
+   "Explained that sharing problems early no longer cost the contractor money",
+   "Named conditions: a skilled, wealthy client willing to be closely involved",
+   "Separated construction success from readiness to operate",
+   "Suggested reasons for the blind spot (e.g. boundary between builder and airline, less time for testing and training)",
+   "Avoided concluding too much from one case",
+   "Gave a conditional recommendation"
+  ],
+  "followups": [
+   "How could a dishonest contractor exploit a contract that pays real costs?",
+   "Who should have had the authority to delay the opening?",
+   "Where do you manage the building well and forget opening day?"
+  ],
+  "analysis": "Under a normal fixed price, a contractor who finds a crack loses money by reporting it. Under T5's agreement, reporting it early was the profitable thing to do. That's the real innovation: honesty stopped being expensive. It needs a client with money, expertise and the will to be present each day. With a weak client, paying real costs is an invitation to spend. And yet the famous success had a chaotic first week. The agreement shaped the building work, while opening depended on the airline's staff, training and full rehearsals, which had been cut short. Risk hides at the boundary of whatever you've decided is “the project”. I'd copy the principle, giving each risk to whoever can best control it, and add a question: who is responsible for the first morning?"
+ },
+ {
+  "id": "EP-4-2",
+  "type": "E",
+  "track": "projects",
+  "level": 4,
+  "title": "Everyone has a veto",
+  "focus": "the Big Dig: many powers, one tunnel",
+  "concepts": [
+   "proj.stakeholders",
+   "proj.change-control",
+   "think.systems"
+  ],
+  "scenario": "Boston's Big Dig put an elevated highway underground, below a living city. National and state governments, the city, residents, environmental groups and many contractors all had a say. An early estimate was about 2.6 billion dollars, in 1982 prices; the final cost was nearly 15 billion, part of it due to inflation (how much is disputed) and part to additions that communities had fought for. It finished years late. In 2006, ceiling panels fell in a tunnel and killed a woman in her car; investigators pointed to the use of an unsuitable adhesive.\n\nToday parks stand where the old highway cut the city in two.",
+  "tasks": [
+   "Which cost increases might be called failures, and which the price of democracy?",
+   "Comparing 2.6 with 15 billion is common. What is unfair about it?",
+   "When pressure rises and nobody chooses a trade-off, what gives way?",
+   "You are asked to lead a similar project. What would you do in the first 100 days?",
+   "How do you honour public voice without letting every voice reopen every decision?"
+  ],
+  "keyPoints": [
+   "Separated poor estimates, inflation, and additions with real public benefit",
+   "Noted that the figures come from different years and different scopes",
+   "Connected unspoken pressure with safety or quality, without claiming that it caused the death",
+   "Proposed a clear process: who decides, by when, and how later changes are paid for",
+   "Showed that early and real consultation reduces late objections",
+   "Admitted a real tension between speed and voice"
+  ],
+  "followups": [
+   "Who should pay when one group's demand raises the cost for all?",
+   "Would you publish an estimate that you knew was too low to win support?",
+   "What does the park do to your judgment, and should it?"
+  ],
+  "analysis": "A single figure hides three stories. Some growth was inflation, some was bad estimating, and some bought things that people wanted: parks, less noise, better routes. Calling it all waste is as lazy as calling it all vision. The comparison also sets an early, smaller plan in older dollars against the final one. The death demands care. Investigators pointed to an adhesive that slowly gave way and to failures to check it. It would be too easy to say “politics killed her”. What we can say is that where pressure is constant and no one names the trade-off, checking is what gets thin. In the first 100 days: publish a range, not a number; agree who decides what; consult seriously, then close questions with a date; and make anyone who reopens one bring the money and the reason."
+ },
+ {
+  "id": "EP-4-3",
+  "type": "E",
+  "track": "projects",
+  "level": 4,
+  "title": "The honest estimate that loses",
+  "focus": "incentives to be optimistic",
+  "concepts": [
+   "proj.estimation",
+   "proj.incentives",
+   "think.base-rates"
+  ],
+  "scenario": "Two teams compete to build a city tram. Team A says 400 million and four years. Team B says 650 million and six years, and shows that eleven of twelve comparable tram lines cost at least 40% more than their winning offers.\n\nThe mayor faces an election in two years. She says to you, her adviser: “B may be right, but I can't sell 650. If we choose A, at least it gets built.”",
+  "tasks": [
+   "Reconstruct the mayor's argument as fairly as you can.",
+   "What does B's evidence show, and what doesn't it show?",
+   "Who bears the cost if A's figure is false?",
+   "If cities always choose the lowest offer, what happens to honest firms?",
+   "What do you advise? Include what the mayor could say in public."
+  ],
+  "keyPoints": [
+   "Gave the mayor's argument its strength: useful projects may need optimism to begin",
+   "Used the base rate, and asked whether the twelve cases are truly comparable or were selected by B",
+   "Named taxpayers, other services and future leaders as those who pay",
+   "Explained the wider effect: honest bidders lose, so estimates become less honest",
+   "Proposed an alternative (e.g. adjust both bids by past overruns, build in stages, reward accuracy)",
+   "Took a position on deceiving the public",
+   "Wrote words that a politician could really use"
+  ],
+  "followups": [
+   "The Sydney Opera House was built on a false estimate. Does that support the mayor?",
+   "How would you check whether B's price is honest or simply high?",
+   "Where do you accept a figure because you like it?"
+  ],
+  "analysis": "The mayor's argument deserves respect. Trams last for fifty years, estimates are forgotten, and strict honesty may mean that nothing is built. But look at what it asks of you: to let the public choose without a fact that you believe. The cost falls on people who weren't told, and the effect spreads, because next time B will also offer 400. B's evidence is strong but not neutral. B chose the twelve lines, so check them. If they stand, adjust both offers by the same record: A becomes at least 560, and the gap nearly closes. Then build in stages: “The first line, five kilometres, for 250 million, open before we decide on the second.” In public: “Most cities promise you a low price and send the bill later. I'm giving you the real one now.” It's a risk. It is also a line that her opponent will find hard to use against her."
+ },
+ {
+  "id": "EP-4-4",
+  "type": "E",
+  "track": "projects",
+  "level": 4,
+  "title": "Decide now, or wait?",
+  "focus": "timing an irreversible decision",
+  "concepts": [
+   "proj.last-moment",
+   "think.decision",
+   "proj.channels"
+  ],
+  "scenario": "You lead a museum. Within ten days you must decide whether to sign for a new site. Signing costs 2 million and can't be undone. In four months you'll know whether a train station will open next to it, which you think is 50% likely. With a station the site would be worth 6 million to the museum; without one, only 1 million.\n\nThe seller offers another choice: for 300,000, which you won't get back, you can wait four months and then buy at the same price or walk away. A committee of twelve wants to discuss it.",
+  "tasks": [
+   "Compare signing now with paying to wait. Use expected values.",
+   "How likely must the station be before the two choices are equal?",
+   "What do the numbers leave out?",
+   "How would you involve the committee of twelve in ten days?",
+   "Decide, and say what would change your mind."
+  ],
+  "keyPoints": [
+   "Signing now: 0.5 × 6 + 0.5 × 1 − 2 = +1.5 million",
+   "Waiting: 0.5 × (6 − 2) + 0.5 × 0 − 0.3 = +1.7 million, so waiting is slightly better",
+   "Found that they're equal at 70%: 5p − 1 = 4p − 0.3",
+   "Pointed out that waiting also limits the loss (0.3 million instead of 1 million)",
+   "Named missing factors: uncertain estimates, other buyers, the museum's ability to survive a loss",
+   "Gave the committee a clear role (e.g. three people prepare, twelve advise, one decides)",
+   "Made a decision with a condition for changing it"
+  ],
+  "followups": [
+   "What if you suspect the seller knows more about the station than you do?",
+   "At what price would waiting stop being worth it?",
+   "When have you paid too much for keeping your options open?"
+  ],
+  "analysis": "Sign now: half the time you gain 6 and half the time 1, an average of 3.5, minus 2 leaves +1.5 million. Wait: with a station you buy and gain 4; without it you walk away with nothing; the average is 2, minus 0.3 leaves +1.7 million. So waiting wins by 0.2, which is within the error of numbers like these. The stronger argument is the worst case: a loss of 0.3 million against a loss of 1 million, which matters if the museum is fragile. The choices are equal at p = 0.7, since 5p − 1 = 4p − 0.3. Above that, sign. The most waiting could be worth here is 0.5 million. Then ask why the seller offers to wait: does he doubt the station? For the committee: twelve people make 66 pairs, so ask three to test the figures by Tuesday, hear all twelve on Thursday and let one person decide on Friday."
+ }
+]

@@ -2,8 +2,9 @@ import { router } from 'expo-router';
 import { Image, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { Btn, Card, H, Label, P, ScoreBar } from '../../components/ui';
-import { getExercise, LEVELS, phraseOfDay, trackMeta, trackOf, TYPES } from '../../lib/content';
-import { attemptOn, displayStreak, finishSession, sessionAvg, startSession, today, todaysSession } from '../../lib/engine';
+import { EnglishToday } from '../../components/english';
+import { getExercise, LEVELS, trackMeta, trackOf, TYPES } from '../../lib/content';
+import { attemptOn, displayStreak, finishSession, sessionAvg, startSession, todaysSession } from '../../lib/engine';
 import { useStore } from '../../lib/store';
 import { serif, useTheme } from '../../lib/theme';
 
@@ -53,6 +54,7 @@ export default function Today() {
       </View>
 
       <View style={[st.wrap, { padding: 18, gap: 16 }]}>
+        {ready ? <EnglishToday /> : null}
         {!ready ? <P muted>Loading your progress…</P> : !ses ? (
           <Card soft>
             <H size={28}>Day {day} is ready</H>
@@ -112,24 +114,8 @@ export default function Today() {
             </View>
           </>
         )}
-        <PhraseOfDay />
       </View>
     </ScrollView>
-  );
-}
-
-function PhraseOfDay() {
-  const t = useTheme();
-  const p = phraseOfDay(today());
-  if (!p) return null;
-  return (
-    <Pressable onPress={() => router.push(`/concept/${p.concept.id}`)} accessibilityRole="button" accessibilityLabel={`Phrase of the day: ${p.say}`}>
-      <Card>
-        <Label>English phrase of the day · {p.use}</Label>
-        <H size={22}>“{p.say}”</H>
-        <Text style={{ color: t.bar, fontSize: 14, fontWeight: '600', marginTop: 8 }}>From: {p.concept.title} →</Text>
-      </Card>
-    </Pressable>
   );
 }
 

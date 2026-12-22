@@ -3,8 +3,9 @@ import { useEffect, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Platform, ScrollView, ScrollViewInstance, StyleSheet, Text, TextInput, View } from 'react-native';
 import { Btn, Card, Check, H, Label, P, Rating, ScoreBar } from '../../components/ui';
 import { ConceptLinks } from '../../components/concepts';
-import { dimsFor, getExercise, isWritten, LEVELS, trackMeta, trackOf, typeMeta } from '../../lib/content';
-import { Attempt, attemptOn, finishSession, saveAttempt, setDraft, today, todaysSession } from '../../lib/engine';
+import { Rich } from '../../components/rich';
+import { dimsFor, getExercise, isEnglish, isWritten, LEVELS, trackMeta, trackOf, typeMeta } from '../../lib/content';
+import { Attempt, attemptOn, finishSession, nextEnglish, saveAttempt, setDraft, today, todaysSession } from '../../lib/engine';
 import { useStore } from '../../lib/store';
 import { serif, useTheme } from '../../lib/theme';
 
@@ -74,10 +75,10 @@ function ExerciseView({ id }: { id: string }) {
 
   return (
     <KeyboardAvoidingView style={{ flex: 1, backgroundColor: t.bg }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
-      <Stack.Screen options={{ title: `${ex.type} · ${meta.name}` }} />
+      <Stack.Screen options={{ title: isEnglish(ex) ? trackMeta(ex.type, trackOf(ex)).name : `${ex.type} · ${meta.name}` }} />
       <ScrollView ref={scroll} contentContainerStyle={st.page} keyboardShouldPersistTaps="handled">
         <View style={st.kicker}>
-          <Text style={{ color: t.mut, fontSize: 14 }}>{meta.long}{trackOf(ex) !== 'core' ? ` · ${trackMeta(ex.type, trackOf(ex)).name}` : ''} · {ex.level ? `Level ${ex.level} ${LEVELS[ex.level - 1].name}` : 'Every level'}</Text>
+          <Text style={{ color: t.mut, fontSize: 14, flex: 1 }}>{isEnglish(ex) ? ex.focus.charAt(0).toUpperCase() + ex.focus.slice(1) : `${meta.long}${trackOf(ex) !== 'core' ? ` · ${trackMeta(ex.type, trackOf(ex)).name}` : ''}`} · {ex.level ? `Level ${ex.level} ${LEVELS[ex.level - 1].name}` : 'Every level'}</Text>
           {phase === 'answer' ? (
             <Text style={{ color: over ? t.acc : t.ink, fontWeight: '700', fontVariant: ['tabular-nums'] }} onPress={() => setRunning(!running)}>
               {mmss(elapsed)} / {meta.min}:00 {running ? '❚❚' : '▶'}
@@ -85,7 +86,7 @@ function ExerciseView({ id }: { id: string }) {
           ) : null}
         </View>
         <H size={32} style={{ marginTop: 6, marginBottom: 14 }}>{ex.title}</H>
-        <P size={17}>{ex.scenario}</P>
+        <Rich size={17}>{ex.scenario}</Rich>
         <Card soft style={{ marginTop: 18 }}>
           <Label>Your tasks</Label>
           {ex.tasks.map((x, i) => <P key={i} style={{ marginBottom: 4 }}>{i + 1}. {x}</P>)}
@@ -94,7 +95,7 @@ function ExerciseView({ id }: { id: string }) {
         {phase === 'answer' ? (
           <View style={{ marginTop: 20 }}>
             <Label color={t.ink}>{talk ? 'Your talk, in one pass' : 'Your answer'}</Label>
-            {talk ? <P muted size={14} style={{ marginBottom: 8 }}>Tip: use your keyboard’s microphone to dictate. Speak for 2 to 3 minutes without stopping to edit.</P> : null}
+            {talk ? <P muted size={14} style={{ marginBottom: 8 }}>Tip: use your keyboard’s microphone to dictate. {isEnglish(ex) ? 'Keep to the time in the task, and don’t stop to edit.' : 'Speak for 2 to 3 minutes without stopping to edit.'}</P> : null}
             <TextInput value={answer} onChangeText={onType} multiline placeholder="Think it through, then write. No hints until you've tried." placeholderTextColor={t.mut}
               style={[st.input, { color: t.ink, borderColor: t.line, backgroundColor: t.card }]} textAlignVertical="top" />
             <View style={st.bar}>
@@ -188,7 +189,7 @@ function ExerciseView({ id }: { id: string }) {
             {ex.model ? (
               <Card>
                 <Label>Model answer</Label>
-                <P>{ex.model}</P>
+                <Rich>{ex.model}</Rich>
               </Card>
             ) : null}
             <Card soft>
@@ -203,7 +204,8 @@ function ExerciseView({ id }: { id: string }) {
             </Card>
             <View style={st.bar}>
               {nextId ? <Btn label="Next exercise" onPress={() => router.replace(`/exercise/${nextId}`)} /> : null}
-              <Btn kind={nextId ? 'plain' : 'primary'} label={inSession ? 'Back to today' : 'Done'} onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} />
+              {isEnglish(ex) && !inSession ? <Btn label="Next English drill" onPress={() => router.replace(`/exercise/${nextEnglish(state, date, id).id}`)} /> : null}
+              <Btn kind={nextId || isEnglish(ex) ? 'plain' : 'primary'} label={inSession ? 'Back to today' : 'Done'} onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} />
               <Btn kind="plain" label="Try again" onPress={() => { setPhase('answer'); setAnswer(''); setCovered([]); setRatings({}); setReplies([]); setElapsed(0); top(); }} />
             </View>
           </View>
@@ -215,7 +217,7 @@ function ExerciseView({ id }: { id: string }) {
 
 const st = StyleSheet.create({
   page: { padding: 18, paddingBottom: 60, width: '100%', maxWidth: 820, alignSelf: 'center' },
-  kicker: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', gap: 8 },
+  kicker: { flexDirection: 'row', justifyContent: 'space-between', gap: 12 },
   input: { minHeight: 220, borderWidth: 1, borderRadius: 12, padding: 14, fontSize: 16, lineHeight: 24 },
   bar: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', gap: 10, marginTop: 12 },
   dim: { flexDirection: 'row', alignItems: 'center', gap: 10, marginVertical: 5 },

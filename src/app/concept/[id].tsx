@@ -1,6 +1,7 @@
 import { router, Stack, useLocalSearchParams } from 'expo-router';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { ConceptChip } from '../../components/concepts';
+import { EnglishLesson } from '../../components/english';
 import { Card, H, Label, P } from '../../components/ui';
 import { conceptsOf, exercisesFor, getConcept, trackMeta, trackOf, typeMeta } from '../../lib/content';
 import { lastAttempt } from '../../lib/engine';
@@ -29,39 +30,18 @@ export default function ConceptScreen() {
   return (
     <ScrollView style={{ backgroundColor: t.bg }} contentContainerStyle={st.page}>
       <Stack.Screen options={{ title: c.group }} />
-      <Text style={{ color: t.mut, fontSize: 14 }}>{c.group}</Text>
-      <H size={32} style={{ marginTop: 4 }}>{c.title}</H>
+      <H size={32}>{c.title}</H>
       <P size={18} style={{ fontWeight: '600' }}>{c.summary}</P>
+      {c.domain === 'english' ? <EnglishLesson c={c} /> : <>
       <P>{c.explanation}</P>
       {c.evidence ? <Card soft><Label>How well established</Label><P size={15}>{c.evidence}</P></Card> : null}
-      <Card soft><Label>{c.domain === 'philosophy' ? 'In practice' : c.domain === 'english' ? 'Examples' : 'Example'}</Label><P size={15}>{c.example}</P></Card>
+      <Card soft><Label>{c.domain === 'philosophy' ? 'In practice' : 'Example'}</Label><P size={15}>{c.example}</P></Card>
       <List title="Key ideas" items={c.keyIdeas} />
-      {c.phrases?.length ? (
-        <Card>
-          <Label>Phrase bank</Label>
-          {c.phrases.map((p) => (
-            <View key={p.use} style={{ marginBottom: 12 }}>
-              <Text style={{ color: t.mut, fontSize: 13, fontWeight: '600', marginBottom: 4 }}>{p.use}</Text>
-              {p.say.map((s) => <P key={s} size={16} style={{ marginBottom: 2 }}>“{s}”</P>)}
-            </View>
-          ))}
-        </Card>
-      ) : null}
-      {c.natural?.length ? (
-        <Card>
-          <Label>Say it naturally</Label>
-          {c.natural.map((n) => (
-            <View key={n.stiff} style={{ marginBottom: 10 }}>
-              <P size={15} muted style={{ textDecorationLine: 'line-through' }}>{n.stiff}</P>
-              <P size={15}>{n.natural}</P>
-            </View>
-          ))}
-        </Card>
-      ) : null}
       <List title="How to recognise it" items={c.recognise} />
       <List title="Main objections" items={c.objections} />
       <List title={c.domain === 'philosophy' ? 'Common misreadings' : 'Common mistakes'} items={c.pitfalls} />
       <List title="How to counter it" items={c.counter} />
+      </>}
       {related.length ? (
         <View>
           <Label>Related concepts</Label>
@@ -70,7 +50,7 @@ export default function ConceptScreen() {
       ) : null}
       {practise.length ? (
         <View style={{ gap: 8 }}>
-          <Label>Practise it</Label>
+          <Label>{c.domain === 'english' ? 'All drills for this lesson' : 'Practise it'}</Label>
           {practise.map((e) => {
             const a = lastAttempt(state, e.id);
             const tr = trackOf(e) === 'core' ? typeMeta(e.type).name : trackMeta(e.type, trackOf(e)).name;

@@ -1,0 +1,549 @@
+[
+ {
+  "id": "DC-1-1",
+  "type": "D",
+  "track": "clarity",
+  "level": 1,
+  "title": "Start with the answer",
+  "focus": "answer first",
+  "concepts": [
+   "com.pyramid"
+  ],
+  "scenario": "Your manager asks, “Which hotel should we use for the team weekend?” This is what you were about to say:\n\n“So, I called four hotels. The first one didn't answer until Tuesday. The Lakeside has a nice garden but only 14 rooms. Then there's the Station Hotel, which has 30 rooms and costs 90 each. The Park is 140. The Station also has a free meeting room, and we're 22 people. Oh, and it's five minutes from the train.”",
+  "tasks": [
+   "Find the answer that is hidden in the text.",
+   "Choose the two or three facts that support it.",
+   "Rewrite it in no more than 50 words, with the answer first.",
+   "Say it aloud once without reading."
+  ],
+  "keyPoints": [
+   "The first sentence names the Station Hotel",
+   "Gave two or three reasons: enough rooms for 22, lower price, free meeting room or near the train",
+   "Left out the phone calls and the late reply",
+   "Kept to 50 words or fewer",
+   "Stopped after the last reason"
+  ],
+  "followups": [
+   "Which fact did you leave out that your manager might ask about?",
+   "When would it be better not to start with the answer?",
+   "What question do people ask you every week that you could answer this way?"
+  ],
+  "model": "“I'd go for the Station Hotel. It has room for all 22 of us, it's 90 a night instead of 140 at the Park, and it includes a free meeting room. It's also five minutes from the train. Shall I book it?”",
+  "analysis": "The first version tells the story of the search, in the order in which it happened. Your manager has to hold six facts without knowing which ones matter. With the answer first, each fact has a job. The Lakeside disappears, because it can't hold 22 people, and it can come back if someone asks. Notice the last sentence: it tells your manager what you need. If you find it hard to choose what to leave out, ask of each fact: “Would the decision change without it?”"
+ },
+ {
+  "id": "DC-1-2",
+  "type": "D",
+  "track": "clarity",
+  "level": 1,
+  "title": "Eleven steps, three parts",
+  "focus": "grouping for the listener",
+  "concepts": [
+   "com.working-memory"
+  ],
+  "scenario": "A new volunteer at an animal shelter needs to know the morning routine. A colleague lists it like this:\n\n“Unlock the gate, turn off the alarm, check the night notes, feed the dogs, feed the cats, clean the bowls, clean the cages, walk the big dogs, walk the small dogs, write what each animal ate, and put the keys back.”",
+  "tasks": [
+   "Group the eleven steps into three parts and give each a short name.",
+   "Write an opening sentence that says how many parts there are.",
+   "Explain the routine in under 90 words.",
+   "Say where you would pause."
+  ],
+  "keyPoints": [
+   "Used three (or four) groups, each with a clear name",
+   "Announced the number of parts first",
+   "Kept a sensible order, close to the real one",
+   "No steps lost, or said that a written list has the details",
+   "Put pauses between the groups"
+  ],
+  "followups": [
+   "Why is three easier than eleven if the content is the same?",
+   "Which step would be most serious to forget, and how would you mark it?",
+   "How would you check that the volunteer understood?"
+  ],
+  "model": "“The morning has three parts: open up, care for the animals, and close the loop. First, open up: unlock the gate, turn off the alarm and read the night notes. (pause) Second, the animals: feed them, clean the bowls and cages, then walk the dogs, big ones first. (pause) Third, close the loop: write down what each animal ate and put the keys back. If you remember only one thing, read the night notes first. They tell you if an animal is ill.”",
+  "analysis": "New information has to be held in working memory, which has room for around four items. An eleven-step list overflows it, and the first steps are lost before the last arrive. Groups give the listener three hooks on which to hang the rest. The names matter: “care for the animals” tells you what belongs there, while “part two” doesn't. The final sentence uses another principle: if they'll forget something, choose what they mustn't forget. A written list is still useful. Speaking gives the shape and paper holds the details."
+ },
+ {
+  "id": "DC-1-3",
+  "type": "D",
+  "track": "clarity",
+  "level": 1,
+  "title": "Because, which means, so",
+  "focus": "showing your reasoning",
+  "concepts": [
+   "com.reasoning"
+  ],
+  "scenario": "Each of these is a fact with no meaning attached. The listener is left thinking, “OK… and?”\n\n1. Only 12 people have signed up for the course.\n2. The supplier has changed its delivery day to Thursday.\n3. Three customers asked the same question this morning.\n4. The train strike is on the 9th.",
+  "tasks": [
+   "Add “which means…” to each fact.",
+   "Add “so…” with a recommendation.",
+   "For one of them, write a different “which means” from the same fact.",
+   "Say all four aloud, as if to a colleague."
+  ],
+  "keyPoints": [
+   "Each implication really follows from the fact",
+   "Each “so” is an action or a decision, not another fact",
+   "Gave an alternative reading for at least one",
+   "Marked uncertainty where it exists (“probably”, “it may mean”)",
+   "Each one took two sentences or fewer"
+  ],
+  "followups": [
+   "Which of your “which means” is a guess? How would you check it?",
+   "When is it better to give the fact and let the other person interpret it?",
+   "Which facts do you report at work without saying what they mean?"
+  ],
+  "model": "1. “Only 12 people have signed up, which means we won't cover the room, so I'd move it to the small room or wait until May.”\n2. “The supplier now delivers on Thursday, which means we'll have no fresh stock on Wednesday, so let's order a little extra each week.”\n3. “Three customers asked the same question this morning, which probably means the sign is unclear, so I'll rewrite it today.”\n4. “The train strike is on the 9th, which means half the team can't get in, so could we meet online?”\nAnother reading of 1: “…which may mean people haven't seen the invitation, so let's send a reminder before we decide.”",
+  "analysis": "“Which means” is where your value lies: others often have the same fact, but not your understanding of it. It's also where mistakes happen, so make it visible. Look at the two readings of the first fact. Low interest and a lost email lead to opposite actions, and when you say your reading aloud, a colleague can correct it. If you're unsure, say so: “probably” is honest and costs nothing. Be careful not to over-explain. When the consequence is obvious to the listener, the fact and the action are enough."
+ },
+ {
+  "id": "DC-1-4",
+  "type": "D",
+  "track": "clarity",
+  "level": 1,
+  "title": "Four ways to answer",
+  "focus": "passive, aggressive, assertive",
+  "concepts": [
+   "com.assertive"
+  ],
+  "scenario": "It's 4:45 on Friday. A colleague says, “Could you check this 30-page report by tonight? It's kind of urgent.” You have a train at 5:30.\n\nFour replies:\nA. “Um… well… OK, I suppose I can try.”\nB. “Seriously? At a quarter to five? Plan better.”\nC. “Sure! No problem. It's not as if I had a life.”\nD. “I can't do all of it tonight, because I'm leaving at five. I can check the summary now or the whole thing on Monday morning. Which would help more?”",
+  "tasks": [
+   "Name the style of each reply.",
+   "For A, B and C: what will probably happen next?",
+   "Why does D work? Name three features.",
+   "Write your own assertive reply to this: “Could you take the minutes again? You're so good at it.”"
+  ],
+  "keyPoints": [
+   "A passive, B aggressive, C passive-aggressive, D assertive",
+   "Predicted consequences for the relationship and for the work",
+   "Named features of D: clear no, short reason, real options, a question",
+   "Own reply says no (or not this time) without attack or long apology",
+   "Own reply offers a way forward, such as taking turns"
+  ],
+  "followups": [
+   "When might A be the right choice?",
+   "How would you change D for a very senior person?",
+   "Which style do you fall into when you're tired?"
+  ],
+  "model": "A passive, B aggressive, C passive-aggressive, D assertive.\nAfter A: you miss your train or do a poor check, and you're asked again next Friday. After B: they feel attacked and avoid you. After C: they may think you agreed.\nMinutes: “Thanks! I've done the last three, so I'd like someone else to take a turn today. I'm happy to share my template.”",
+  "analysis": "All four replies come from the same feeling: this isn't a good time. Only D says it in a way the other person can use. It refuses clearly, gives one short reason and turns to what is possible. Note what's missing: no “I'm so sorry”, no list of five excuses. Each extra reason is something the other person can argue with. B may be just as honest, but it judges the person instead of answering the request. Context matters too. How direct you can be varies with culture and position, so keep the structure and adjust the softness: “I'm afraid I can't…”, “Would it help if…?”"
+ },
+ {
+  "id": "DC-2-1",
+  "type": "D",
+  "track": "clarity",
+  "level": 2,
+  "title": "A problem worth solving",
+  "focus": "SCQA openings",
+  "concepts": [
+   "com.scqa"
+  ],
+  "scenario": "You want the owners of an apartment building to pay for a bicycle room. At the last meeting someone began, “I'd like to propose a bicycle room. It would cost 9,000,” and the answer was, “Why? We've never needed one.”\n\nFacts: 40 apartments; two years ago about 10 bicycles, now 37; bicycles stand in the hallway; last month the fire inspector gave a written warning; the old coal cellar is empty.",
+  "tasks": [
+   "Write one sentence for each: Situation, Complication, Question, Answer.",
+   "Join them into an opening of under 45 seconds.",
+   "Which fact is your strongest complication? Why?",
+   "What will the first objection be? Prepare one sentence."
+  ],
+  "keyPoints": [
+   "The situation is short and nobody would dispute it",
+   "The complication uses the growth in bicycles or the fire warning",
+   "The question follows naturally from the complication",
+   "The answer names the coal cellar and the cost",
+   "Didn't exaggerate the danger",
+   "Prepared for an objection such as cost or “I don't have a bicycle”"
+  ],
+  "followups": [
+   "How would your opening change if the owners were already worried about fire?",
+   "What if the warning had been only spoken?",
+   "When does a complication become a scare tactic?"
+  ],
+  "model": "“Our hallway is the only way out for 40 apartments. (S) Two years ago there were about ten bicycles in it. Today there are 37, and last month the fire inspector gave us a written warning. (C) So where can they go? (Q) I suggest the old coal cellar. It's empty, and we can turn it into a bicycle room for about 9,000. (A)”\nObjection, “I don't have a bicycle”: “You do have that hallway. This clears the way out for all of us.”",
+  "analysis": "The first speaker offered a solution to people who saw no problem. The price then arrived with nothing on the other side of the scale. SCQA lets the listeners meet the problem first and reach the question themselves. The fire warning is the strongest complication, because it affects everyone, comes from outside and is in writing. The number 37 makes it visible. Don't push further than the facts allow: “We could all die in there” might work once, but it would cost you trust. If they're already worried, skip to the answer."
+ },
+ {
+  "id": "DC-2-2",
+  "type": "D",
+  "track": "clarity",
+  "level": 2,
+  "title": "Explain it to someone who doesn't know",
+  "focus": "the curse of knowledge",
+  "concepts": [
+   "com.curse",
+   "com.working-memory"
+  ],
+  "scenario": "A clerk at a tax office gives a new resident this instruction:\n\n“You just need to submit the standard declaration with your ID number before the cut-off, claim the usual deductions, and if you're over the threshold you'll obviously have to do the supplementary form.”\n\nThe resident nods and leaves. She has understood almost nothing.",
+  "tasks": [
+   "List each word or phrase that assumes knowledge.",
+   "Which of them would you explain, and which could you leave out?",
+   "Rewrite it for someone new, in short sentences. Invent simple details if you need to.",
+   "Write one question that really checks understanding. “Is that clear?” doesn't count."
+  ],
+  "keyPoints": [
+   "Found at least five: standard declaration, ID number, cut-off, usual deductions, threshold, supplementary form",
+   "Noticed “just” and “obviously”, which make it hard to ask",
+   "Began with what she needs to do and by when",
+   "Left out or postponed what doesn't apply to most people",
+   "Used an understanding check that makes her say or do something"
+  ],
+  "followups": [
+   "Why did she nod?",
+   "How do you simplify without talking down to someone?",
+   "Which words from your work would puzzle your neighbour?"
+  ],
+  "model": "“You need to do one thing: send this form by 31 May. It tells us how much you earned last year. (pause) You'll need your tax number. It's at the top of this letter, here. (pause) If you paid for childcare or travel to work, write that on page two, because you may pay less tax. Most people stop there. If you earned more than 50,000, there's one more page, and I can show you that now.”\nCheck: “So that I know I explained it well: what will you do first when you get home?”",
+  "analysis": "The clerk isn't careless. After ten years, “the usual deductions” is a single familiar thing to him. To her it's a locked door. “Just” and “obviously” lock it twice, because now asking a question means admitting that she missed something simple. The rewrite begins with one action and one date, explains words by what they do, and puts the rare case last. The check matters most. “Is that clear?” invites a polite yes. “What will you do first?” shows what arrived, and by putting the responsibility on the explanation, it lets her get it wrong without embarrassment."
+ },
+ {
+  "id": "DC-2-3",
+  "type": "D",
+  "track": "clarity",
+  "level": 2,
+  "title": "Observation, impact, request",
+  "focus": "raising a problem without blame",
+  "concepts": [
+   "com.assertive",
+   "off.conflict-types"
+  ],
+  "scenario": "Your colleague Ben sends the weekly figures late. Three times this month they came after 5 p.m., and you had to finish your report at home in the evening. You've written this message but haven't sent it:\n\n“Ben, you're always late with the figures. It's really unprofessional and you obviously don't care about other people's time. Please be more considerate.”",
+  "tasks": [
+   "Underline the judgments. What could a camera have recorded?",
+   "Rewrite the message: observation, impact, request.",
+   "Make the request specific enough that you both know if it's been met.",
+   "Add one question that allows for something you don't know."
+  ],
+  "keyPoints": [
+   "Removed “always”, “unprofessional”, “obviously don't care”",
+   "Used a fact with a number and a time",
+   "Described the effect on own work without exaggeration",
+   "Asked for something specific (e.g. by 3 p.m. on Thursdays)",
+   "Asked an open question about the cause",
+   "Kept the tone friendly but didn't apologise for raising it"
+  ],
+  "followups": [
+   "What if Ben says, “I get them late too”?",
+   "Would you say it or write it? Why?",
+   "What would you do if nothing changed after two weeks?"
+  ],
+  "model": "“Hi Ben, the figures arrived after five three times this month, so I finished the report at home on those evenings. Could you send them by 3 p.m. on Thursdays? If something is holding them up on your side, tell me, and we can look at it together.”",
+  "analysis": "“Always late” is false, since it was three times, and Ben will answer the word “always” instead of the problem. “Unprofessional” and “don't care” are guesses about his character. The facts are stronger without them: three times, after five, my evenings. “More considerate” can't be measured, while “by 3 p.m. on Thursdays” can. The last sentence isn't only politeness. You don't know why it happens, and Ben may be waiting for someone else. If he is, the problem just moved one step closer to a solution, and you haven't insulted the person who can help you."
+ },
+ {
+  "id": "DC-2-4",
+  "type": "D",
+  "track": "clarity",
+  "level": 2,
+  "title": "“It's just a theory”",
+  "focus": "correcting words that shrink your work",
+  "concepts": [
+   "com.downgrading",
+   "eng.hedging"
+  ],
+  "scenario": "You counted 300 complaints: 212 mention late delivery. In a meeting, the chair says, “So Lena has a theory about deliveries.” Later: “She's a bit worried about the drivers.” The minutes say: “L. shared some thoughts on complaints.”\n\nYou haven't studied why deliveries are late. You do suspect the new route plan.",
+  "tasks": [
+   "For each of the three phrases: what was lost?",
+   "Write a correction for the meeting: one sentence, friendly, no accusation.",
+   "Write a short email that corrects the minutes.",
+   "Which part of your work really is a theory? Say it at its true strength."
+  ],
+  "keyPoints": [
+   "Corrected the status (count, finding), not the person",
+   "Used the number: 212 of 300, about 71%",
+   "Kept the correction to one or two sentences",
+   "The email offers replacement wording",
+   "Kept the route plan clearly labelled as a suspicion",
+   "Avoided claiming that the drivers are the cause"
+  ],
+  "followups": [
+   "How would you find out whether the chair does this on purpose?",
+   "When isn't it worth correcting?",
+   "Do you use words that shrink your own work?"
+  ],
+  "model": "In the meeting: “Small correction: it's a count, not a theory. 212 of the 300 complaints mention late delivery.”\nEmail: “Thanks for the minutes. Could we change point 4 to: ‘L. presented an analysis of 300 complaints; 212 (71%) mention late delivery’? That way we'll have the number when we come back to it.”\nTrue strength: “What I don't know yet is why. I suspect the new route plan, but I haven't tested that.”",
+  "analysis": "Nobody disagreed with you, and yet your finding became a feeling. People act on the label: a count needs a response, and “some thoughts” need a polite nod. Correct the word, give the number and stop. If you explain for two minutes, it starts to sound like a defence. The minutes matter more than the meeting, because in three months they'll be all that's left. Then apply the same rule to yourself. “212 of 300” is solid, “because of the route plan” is not. Saying clearly which is which makes the solid part harder to shrink. And whoever wrote “thoughts” was probably just in a hurry."
+ },
+ {
+  "id": "DC-3-1",
+  "type": "D",
+  "track": "clarity",
+  "level": 3,
+  "title": "Build a pyramid",
+  "focus": "structuring a recommendation",
+  "concepts": [
+   "com.pyramid",
+   "com.reasoning"
+  ],
+  "scenario": "You've studied whether a town library should open on Sundays. Your notes:\n\n• Visitors have fallen 15% in three years\n• 62% of 400 people surveyed would come on Sundays\n• Sunday staff cost 30% more\n• The next town opened on Sundays: visits rose 11% in the first year\n• Two employees volunteered for Sundays; the union wants a written agreement\n• Mondays are the quietest day: 6% of visits\n• Closing on Mondays would save about what Sundays cost\n• The survey was only given to people already in the library",
+  "tasks": [
+   "Write your main point in one sentence.",
+   "Choose three supporting points of the same kind, and put evidence under each.",
+   "Where does the weak survey belong?",
+   "Present it aloud in 90 seconds.",
+   "What did you leave out, and why?"
+  ],
+  "keyPoints": [
+   "The main point is a recommendation, not a topic (“Open on Sundays, close on Mondays”)",
+   "Three supports with no overlap (e.g. people would come / it costs about the same / staff can do it)",
+   "Every fact used supports the point above it",
+   "Was open about the survey's bias instead of hiding it",
+   "Named the condition: a written agreement with the union",
+   "Finished with the decision needed"
+  ],
+  "followups": [
+   "Turn it round: build the best pyramid against opening on Sundays.",
+   "How would the order change for the union?",
+   "Which one fact would make you change your recommendation?"
+  ],
+  "model": "“I recommend that we open on Sundays and close on Mondays, for a one-year trial. There are three reasons.\nFirst, people are likely to come. The next town saw visits rise by 11% in its first year. In our survey 62% said they'd use it, though we asked only people who already visit, so I'd treat that number with caution.\nSecond, it costs about the same. Sunday staff cost 30% more, but closing on Monday, our quietest day with 6% of visits, saves roughly that amount.\nThird, we can staff it. Two people have volunteered. The union wants a written agreement, and we need that before we start.\nWhat I need today is your permission to negotiate that agreement.”",
+  "analysis": "“I'd like to talk about opening hours” is a topic. “Open on Sundays, close on Mondays” is a point: someone can disagree with it. The three supports answer the listener's natural questions: will it work, can we afford it, can we do it? They're the same kind of thing and don't overlap. The weak survey stays, with its weakness named. If you hide it, the first person to notice will doubt everything else. The 15% fall was left out here because it explains why we're looking, not why Sundays are the answer. It would make a good complication if the audience didn't see a problem."
+ },
+ {
+  "id": "DC-3-2",
+  "type": "D",
+  "track": "clarity",
+  "level": 3,
+  "title": "A good analogy, and where it breaks",
+  "focus": "explaining with analogies",
+  "concepts": [
+   "com.working-memory",
+   "com.curse"
+  ],
+  "scenario": "Good analogies borrow something the listener already knows. Bad ones mislead.\n\nChoose one idea to explain to a curious 14-year-old:\n• inflation\n• how a vaccine works\n• why adding a road can make traffic worse\n• an idea from your own work",
+  "tasks": [
+   "Explain it in two plain sentences with no analogy.",
+   "Give an analogy from everyday life and match at least two parts.",
+   "Say where the analogy stops being true.",
+   "Put everything into a talk of under 90 seconds.",
+   "Give a question that would show whether the listener can use the idea."
+  ],
+  "keyPoints": [
+   "The plain version is correct",
+   "The analogy comes from something a 14-year-old knows",
+   "Connected the parts explicitly (“the X is like the Y”)",
+   "Named at least one real limit",
+   "The question asks for use, not repetition",
+   "Kept to one analogy"
+  ],
+  "followups": [
+   "What wrong idea might your analogy plant?",
+   "How would you explain it to an expert in another field?",
+   "Which analogy that you learned at school turned out to mislead you?"
+  ],
+  "model": "Vaccine: “A vaccine shows your body a harmless piece or copy of a germ. Your body learns to recognise it, so it can react faster if the real one comes.\nThink of a fire drill. There's no fire, but everyone learns where to go. The vaccine is the drill, and your immune cells are the people who learn the route. When there's a real fire, they lose no time.\nHere's where the picture stops working. After a drill, people simply remember. Your body actually builds new cells and antibodies, and for some diseases that protection fades, so you need another drill.\nSo here's a question: why might you still catch the disease, but be less ill?”",
+  "analysis": "An analogy works like a loan: the listener already owns the picture, so there's less to build. But the picture brings along everything else it contains, including what's wrong for your case. That's why the third step matters. By saying where it breaks, you prevent the false conclusion and show that you understand the subject itself. One analogy is usually enough; two make the listener translate between them. The final question should need the idea. “What is a vaccine?” can be answered by repeating your words. “Why might you still catch it, but be less ill?” needs understanding."
+ },
+ {
+  "id": "DC-3-3",
+  "type": "D",
+  "track": "clarity",
+  "level": 3,
+  "title": "Why, how, what",
+  "focus": "speaking about purpose without empty words",
+  "concepts": [
+   "com.golden-circle",
+   "eng.storytelling"
+  ],
+  "scenario": "A hospital kitchen plans to replace its fixed menu with a choice of three meals. The announcement says:\n\n“From 1 March we will introduce the new MealSelect system with three options, tablet ordering and optimised portioning, in line with our commitment to excellence.”\n\nKitchen staff fear more work. Last year 38% of the food came back uneaten, and some patients recovering from surgery lost weight.",
+  "tasks": [
+   "What is missing from the announcement?",
+   "Write a why that is true of this kitchen and could not be used by a bank.",
+   "Add the how and the what, in that order.",
+   "Speak to the kitchen staff for 60 to 90 seconds.",
+   "Deal honestly with the fear of more work."
+  ],
+  "keyPoints": [
+   "The why is about patients eating and recovering",
+   "Used a concrete fact or picture (38% uneaten)",
+   "Removed “commitment to excellence” and similar phrases",
+   "The how arrives soon after the why",
+   "Acknowledged the extra work and didn't promise what isn't known",
+   "Didn't blame the staff for the uneaten food"
+  ],
+  "followups": [
+   "When would starting with the why annoy people?",
+   "The claim that this order suits the brain is popular. How strong is it?",
+   "What is the why of your own work, in words you'd say to a friend?"
+  ],
+  "model": "“Last year more than a third of the food we cooked came back on the plate. That isn't because you cook badly. It's because we gave everyone the same thing, whether they could eat it or not. And some people who came here to recover from surgery lost weight.\nPeople heal better when they eat. So we want patients to choose. From 1 March they'll have three meals to choose from, and they'll order on a tablet the evening before, so you'll know the numbers when you start.\nWill it be more work? In the first weeks, yes, I think so. We'll begin on one ward, and I'll be in the kitchen each morning that week. If it doesn't work for you, it won't work for them.”",
+  "analysis": "“Commitment to excellence” fits a bank, a zoo and a hospital, so it says nothing about any of them. The real why was lying in the figures: food that nobody could eat, and patients getting thinner. Starting there gives the change a reason before it brings a cost. Two things keep it from becoming a speech. The first is respect: say plainly that the cooking isn't the problem. The second is honesty about the work, since staff will discover the truth by the second day. On the theory: why-first is useful as a habit, but claims that it matches the structure of the brain go beyond the evidence. For a quick factual question, start with the what."
+ },
+ {
+  "id": "DC-3-4",
+  "type": "D",
+  "track": "clarity",
+  "level": 3,
+  "title": "The same news, three listeners",
+  "focus": "adapting reasoning to the audience",
+  "concepts": [
+   "com.reasoning",
+   "com.pyramid",
+   "off.status"
+  ],
+  "scenario": "You organise a food festival that opens in nine days. The company supplying the tents has just told you that half of them won't arrive. A second company can cover it for an extra 6,000, but you must confirm by tomorrow at noon. Without it, 20 of the 45 stalls would stand in the open.",
+  "tasks": [
+   "Tell the director, who can approve money and has two minutes.",
+   "Tell the stall owners, who are worried about their business.",
+   "Tell a new assistant, who wants to learn how you think.",
+   "What stays the same in all three? What changes?"
+  ],
+  "keyPoints": [
+   "Director: decision, amount and deadline in the first sentences",
+   "Stall owners: what it means for them, what is certain and what isn't, and when they'll hear more",
+   "Assistant: the criteria and the options that were rejected, not only the result",
+   "The facts don't contradict each other across the three",
+   "Nothing important was hidden from the stall owners",
+   "Each version is under a minute"
+  ],
+  "followups": [
+   "Should the stall owners hear before the decision is made?",
+   "What if the director asks, “Whose fault is this?”",
+   "Which of these three do you find hardest, and why?"
+  ],
+  "model": "Director: “I need your approval for 6,000 by noon tomorrow. Half the tents aren't coming. Another company can replace them, but only if we confirm by then. Otherwise 20 of our 45 stalls have no cover. I recommend that we pay, and then try to recover the money from the first supplier.”\nStall owners: “One of our tent suppliers has let us down. We've found a replacement and expect to confirm it tomorrow. If that changes, some stalls would have no cover, and we'd call you first. You'll hear from me by 3 p.m. tomorrow, whatever happens.”\nAssistant: “I looked at three things: safety, cost and time. We could have fewer stalls, but we've promised those places. We could wait for the first company, but then we'd have no plan if they failed again. 6,000 is a lot. Refunding 20 stalls could cost us more, and I'd want to check that figure. What would you have looked at?”",
+  "analysis": "The truth stays the same, and the question in the listener's mind changes. The director asks: “What do you need from me?” The stall owners ask: “Am I all right, and when will I know?” The assistant asks: “How did you get there?” Most mistakes come from giving one listener another's answer: the director gets the story, and the stall owners get “we're handling it”. Pay attention to the promise to the stall owners: a time, not a result. You can keep “by 3 p.m. tomorrow” whatever happens, but not “everything will be fine”."
+ },
+ {
+  "id": "DC-4-1",
+  "type": "D",
+  "track": "clarity",
+  "level": 4,
+  "title": "When the answer shouldn't come first",
+  "focus": "choosing the order for a hostile audience",
+  "concepts": [
+   "com.pyramid",
+   "com.scqa",
+   "eng.persuading"
+  ],
+  "scenario": "You chair a village sports club. Your group has concluded that the club must sell its old clubhouse. The roof needs 180,000; the club has 35,000; membership has fallen from 410 to 260. A buyer offers 240,000 and would allow the club to use two rooms for ten years. Many older members built that house with their own hands. Tonight they fill the hall.",
+  "tasks": [
+   "Why could “We recommend selling the clubhouse” as the first sentence fail here?",
+   "What are the arguments for saying it early anyway?",
+   "Plan the order of your talk and justify it.",
+   "Give the first 60 seconds.",
+   "How do you persuade them without hiding where you're heading?"
+  ],
+  "keyPoints": [
+   "Saw that the loss is about identity, not only money",
+   "Recognised that hiding the conclusion can feel like manipulation",
+   "Found an order that includes both, such as saying early that this is about the future of the house and that it will hurt",
+   "Gave the facts so that listeners could draw their own conclusion",
+   "Presented the alternatives seriously, including raising the 145,000",
+   "Gave the members a real role in the decision"
+  ],
+  "followups": [
+   "What if someone calls out, “Just say it: you want to sell!”?",
+   "Which argument against selling do you find strongest?",
+   "When have you been told bad news badly?"
+  ],
+  "model": "“Good evening. Some of you laid the floor we're standing on. So I'll tell you straight away what tonight is about: whether we can keep this house. Our group has come to a conclusion, and it wasn't the one we hoped for. I'd like to show you what we found, and then I want to hear what we've missed, because you will decide this, not us.\nThe roof won't last another two winters. Repairing it costs 180,000. We have 35,000. Ten years ago 410 of us could have shared the rest. Today there are 260.\nWe looked at three ways forward: raise the money, borrow it or sell the house and keep a home in it. I'll go through all three…”",
+  "analysis": "Answer-first serves someone who wants a decision quickly. These listeners aren't waiting for a recommendation; they fear one. If you open with “sell”, they'll spend the evening defending themselves, not listening. But if you hide it until minute twenty, they'll feel led into a trap, and they'll be right. The middle way is to be open about the subject, the pain and the fact that a conclusion exists, and then to walk the road together. That only works if the alternatives are real. 145,000 from 260 members is about 560 each: hard, not absurd. If someone calls out, “You want to sell!”, answer plainly: “Yes, that's what we recommend. Let me show you why, and then tell me where I'm wrong.”"
+ },
+ {
+  "id": "DC-4-2",
+  "type": "D",
+  "track": "clarity",
+  "level": 4,
+  "title": "Say no to someone powerful",
+  "focus": "assertive under pressure",
+  "concepts": [
+   "com.assertive",
+   "proj.constraints",
+   "off.escalation"
+  ],
+  "scenario": "You run quality control at a food company. The head of sales, two levels above you, calls: “The customer needs the batch tomorrow. Your tests take three days, I know, but they've always been fine. Just sign it. I'll take responsibility.”\n\nYou suggest alternatives. The reply: “I thought you were a team player.” Then: “Do you really want to explain to the managing director why we lost this customer?”",
+  "tasks": [
+   "Name the kind of pressure in each of the three statements.",
+   "Write three replies, one for each. Keep them short and calm.",
+   "What can you offer, and what is not negotiable?",
+   "“I'll take responsibility.” Why isn't that enough?",
+   "What will you do after the call?"
+  ],
+  "keyPoints": [
+   "Named the pressure: past success as proof, belonging, fear",
+   "Stayed with the same core sentence instead of inventing new reasons",
+   "Didn't attack or lecture",
+   "Offered something real (e.g. a faster test at an outside lab, a tested batch in stock, a call to the customer)",
+   "Explained that a signature states that tests were done; another person's promise can't make that true",
+   "Planned a written note and, if needed, early contact with own manager"
+  ],
+  "followups": [
+   "Would your answer change if the product were paper towels?",
+   "What would it cost you to be right here?",
+   "Practise the reply aloud. At which point does your voice change?"
+  ],
+  "model": "1. “They've been fine because we test them. I can't sign for a test that hasn't been done.”\n2. “I want us to keep this customer. That's why I'm looking for a way that doesn't risk a recall.”\n3. “If it comes to that, yes, and I'd like us to explain it together. Here's what I can do tonight: check whether an outside lab can give a result by Thursday, and whether any tested stock can go tomorrow. Shall I start?”\nAfterwards: “To confirm our call: batch 81 will be released once the tests are complete, expected Thursday. I'm looking into tested stock and a faster lab and will update you by six.”",
+  "analysis": "The three sentences press three different buttons: habit (“always been fine”), belonging (“team player”) and fear (“explain to the MD”). None of them says anything about the batch. That's why you don't need three defences. Keep one sentence and repeat it calmly. “I'll take responsibility” sounds generous, but your signature states a fact, that the food was tested. No one can take over the truth of that, and the risk is carried by people who eat it. Assertive doesn't mean cold: your offers show that you share the aim. Then write it down, neutrally, and tell your own manager before someone else does. With paper towels, the stakes would be lower and an exception might be reasonable. The false signature still wouldn't be."
+ },
+ {
+  "id": "DC-4-3",
+  "type": "D",
+  "track": "clarity",
+  "level": 4,
+  "title": "Certain, likely, guessing",
+  "focus": "speaking at the right strength",
+  "concepts": [
+   "com.downgrading",
+   "eng.hedging",
+   "think.probabilistic"
+  ],
+  "scenario": "You advise a coastal town about flooding. What you know:\n\n• The sea wall is 60 years old; inspectors measured cracks in 4 of its 30 sections (measured last month)\n• Two experts estimate a 10–20% chance of failure in a severe storm\n• One resident says the wall “moved” last winter\n• You personally suspect that the repair in 2009 was badly done, but have no documents\n\nThe mayor says, “So there are some concerns about the wall.” A journalist asks, “Is the town in danger?”",
+  "tasks": [
+   "Sort the four items by strength and give each a suitable verb or phrase.",
+   "Correct the mayor.",
+   "Answer the journalist in 30 seconds without alarming or playing down.",
+   "What do you say about 2009, and to whom?",
+   "What is dangerous about overstating? About understating?"
+  ],
+  "keyPoints": [
+   "Presented the cracks as measured fact",
+   "Presented 10–20% as an estimate, with its condition (in a severe storm)",
+   "Treated the resident's report as something to check, neither proof nor nonsense",
+   "Kept the 2009 suspicion out of the interview and asked for the documents",
+   "Corrected the mayor's word with a fact and without humiliation",
+   "Named costs on both sides: panic and lost trust, or no action"
+  ],
+  "followups": [
+   "How do you explain “10–20%” to people who hear either “yes” or “no”?",
+   "What if the mayor asks you not to mention the percentage?",
+   "Which of your statements this week was stronger than your evidence?"
+  ],
+  "model": "To the mayor: “I'd put it more strongly than ‘concerns’. The inspectors measured cracks in four of the thirty sections. That's a finding, and it needs a decision.”\nTo the journalist: “The wall is standing and there's no immediate emergency that we know of. But it's 60 years old, and last month's inspection found cracks in four of its thirty sections. Two experts estimate a 10 to 20% chance that it would fail in a severe storm. I consider that too high, and I recommend repairs before next winter. If a storm warning comes, please follow the town's instructions.”\nOn 2009, to the town engineer: “I'd like to see the records of that repair. I have a question about it, not a conclusion.”",
+  "analysis": "Each piece of evidence has its natural strength, and pressure works in both directions: the mayor would like a softer word and the journalist a stronger one. Precise language protects you from both. “Measured”, “estimate”, “reported” and “I suspect” are four different promises. “10–20% in a severe storm” is long, but if you leave out the condition, it becomes false. A picture helps: “If ten towns had a wall like this in such a storm, we'd expect it to fail in one or two.” Your suspicion about 2009 isn't worthless. It's a reason to look for documents. In an interview, it would become an accusation, and the four cracked sections would vanish from the news."
+ },
+ {
+  "id": "DC-4-4",
+  "type": "D",
+  "track": "clarity",
+  "level": 4,
+  "title": "Teach, persuade or decide?",
+  "focus": "choosing the right frame",
+  "concepts": [
+   "com.reasoning",
+   "com.golden-circle",
+   "com.scqa",
+   "com.pyramid"
+  ],
+  "scenario": "You believe that your city should introduce a small charge for driving into the centre. You'll speak on the same subject to four groups:\n\n1. Geography students who want to understand how it works\n2. Shop owners who fear losing customers\n3. The city council, which has five minutes and votes tonight\n4. A friend at dinner who says, “It's just another tax”",
+  "tasks": [
+   "For each group: what question do they really have?",
+   "Choose a structure for each (explain step by step, SCQA, answer first, why first or something else) and say why.",
+   "Give the first two sentences to each group.",
+   "What honest weakness must you mention, and to whom?",
+   "Give the full version for one group in two minutes."
+  ],
+  "keyPoints": [
+   "Found a different question for each group",
+   "Matched structure to purpose, with reasons",
+   "Openings really differ, not only in tone",
+   "Took the shop owners' fear seriously and didn't claim certainty about sales",
+   "Mentioned fairness to people with low incomes or poor bus links",
+   "Didn't tell different groups contradictory things"
+  ],
+  "followups": [
+   "Would you be comfortable if all four groups heard all four talks?",
+   "Which group could change your mind?",
+   "What do you do when someone wants to be persuaded but needs to understand first?"
+  ],
+  "model": "1. Students (explain): “A road is free to use, but not free to fill. Let's see what one more car costs everyone behind it.”\n2. Shop owners (their problem first): “You depend on people being able to get here, and you're worried that this will keep them away. I'd like to begin with what happened in cities that tried it, including where it was difficult.”\n3. Council (answer first): “I recommend a one-year trial with a charge of 3 at peak times, with exemptions for disabled drivers and the income going to buses. There are three reasons.”\n4. Friend (a question): “You may be right that it feels like one. What would convince you that it wasn't, if you could see where the money went?”\nHonest weakness, for all four: “It's hardest on people with little money and no good bus. Without a solution for them, I wouldn't support it.”",
+  "analysis": "One opinion, four questions: How does it work? Will it ruin me? What should we decide? Why should I pay again? The structure follows from the question. Students need the mechanism before the opinion, and if you argue with them, you've stopped teaching. The council needs the decision first. The shop owners need to hear that you've understood their risk, and evidence from other cities is mixed enough that promises would be dishonest. The friend needs a conversation, not a presentation. The first follow-up question is the real test. Adapting means choosing the order, the examples and the depth. If you'd be embarrassed for one group to hear what you told another, you've stopped adapting and started manipulating."
+ }
+]

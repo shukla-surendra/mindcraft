@@ -1,4 +1,4 @@
-import { ALL, CONCEPTS, dimsFor, ExType, Exercise, getExercise, trackOf, TYPES, typeMeta } from './content';
+import { ALL, CONCEPTS, dimsFor, ExType, Exercise, getExercise, trackOf, TYPES, typeMeta, ENGLISH_SKILLS, englishDrills } from './content';
 
 export type Attempt = {
   date: string;
@@ -73,17 +73,18 @@ function schedule(s: State, id: string, score: number, date: string) {
 /* ---------- building a session ---------- */
 // Slots with several tracks take turns: the preferred track moves on by one each session.
 export function preferredTrack(s: State, t: ExType, n = s.sessions.length) {
-  const tracks = typeMeta(t).tracks;
-  return tracks[n % tracks.length].id;
+  const { tracks, rotation } = typeMeta(t);
+  const order = rotation || tracks.map((x) => x.id);
+  return order[n % order.length];
 }
 
 function pickFor(s: State, t: ExType, level: number, date: string, taken: Set<string>): string {
   const pool = ALL.filter((e) => e.type === t && !taken.has(e.id));
   if (t === 'F') {
-    const recent = new Set(s.sessions.slice(-7).flatMap((x) => x.ids));
-    const fresh = pool.filter((e) => !recent.has(e.id));
-    const list = fresh.length ? fresh : pool;
-    return list[s.sessions.length % list.length].id;
+    // Reflections fit every level: take the one shown longest ago, starting with the preferred track.
+    const shown = (e: Exercise) => s.sessions.findLastIndex((x) => x.ids.includes(e.id));
+    const mine = preferredTrack(s, t);
+    return [...pool].sort((a, b) => shown(a) - shown(b) || Number(trackOf(b) === mine) - Number(trackOf(a) === mine))[0].id;
   }
   // 1. Reviews that are due come first, whatever their track.
   const due = pool.filter((e) => e.level <= level && s.review[e.id] && s.review[e.id].due <= date)
@@ -195,6 +196,24 @@ export function conceptStats(s: State) {
     const v = ALL.filter((e) => e.concepts?.includes(c.id)).map((e) => lastAttempt(s, e.id)?.score).filter((x) => x != null) as number[];
     return { concept: c, avg: v.length ? v.reduce((a, b) => a + b, 0) / v.length : null, n: v.length };
   });
+}
+
+export function englishProgress(s: State, track?: string) {
+  const list = englishDrills(track);
+  const v = list.map((e) => lastAttempt(s, e.id)?.score).filter((x) => x != null) as number[];
+  return { total: list.length, done: v.length, avg: v.length ? v.reduce((a, b) => a + b, 0) / v.length : null };
+}
+
+// What to practise next in English: anything due for review, then an untried drill near the
+// learner's level from the least-practised skill, then the lowest score.
+export function nextEnglish(s: State, date = today(), exclude?: string): Exercise {
+  const pool = englishDrills().filter((e) => e.id !== exclude);
+  const due = pool.filter((e) => s.review[e.id] && s.review[e.id].due <= date);
+  if (due.length) return due[0];
+  const done = new Map(ENGLISH_SKILLS.map((k) => [k.track as string, englishProgress(s, k.track).done]));
+  const fresh = pool.filter((e) => !lastAttempt(s, e.id));
+  if (fresh.length) return fresh.sort((a, b) => Math.abs(a.level - s.level) - Math.abs(b.level - s.level) || a.level - b.level || done.get(trackOf(a))! - done.get(trackOf(b))!)[0];
+  return pool.sort((a, b) => lastAttempt(s, a.id)!.score - lastAttempt(s, b.id)!.score)[0];
 }
 
 export const displayStreak = (s: State, date = today()) => (s.lastDate && dayDiff(s.lastDate, date) <= 1 ? s.streak : 0);

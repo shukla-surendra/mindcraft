@@ -30,7 +30,7 @@ There is no AI in the app: all content is static JSON, and the app works fully o
 
 ## Content
 
-`src/content/` holds 88 exercises: `level1.json` to `level4.json` (four exercises of each type A–E per level) and `reflection.json` (eight F prompts used at every level). Each exercise has:
+`src/content/` holds 272 exercises and 142 concept cards. The original set is `level1.json` to `level4.json` (four exercises of each type A–E per level) and `reflection.json`. Further tracks, such as logic, philosophy, English and office dynamics, are in `tracks/`, and the lesson cards are in `concepts/`. Each exercise has:
 
 ```json
 {

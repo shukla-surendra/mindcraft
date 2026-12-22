@@ -191,8 +191,29 @@ The goal is a curriculum, not just more exercises, while keeping the app's archi
 
 **English structure and fluency (done):** see `docs/english-plan.md`. Slot D rotates through four tracks, so English appears in 3 of every 4 sessions. The bank has 216 exercises and 96 concepts.
 
-**Next (reordered at your request):**
+**Phase 3 (done): office dynamics, projects and strategy, explaining and influencing, habits**
 
-- Phase 3: psychology, power and office politics
+The ideas come from a separate set of study notes on workplace cases, project case studies and book summaries. Its vocabulary and phrasal-verb material was left out. Only the mechanisms and published theories were used: the workplace scenarios are new, fictional and set in other fields.
+
+- Concept cards (46):
+  - `src/content/concepts/office.json`: 17 cards, group *Office dynamics*, IDs `off.*`
+  - `src/content/concepts/projects.json`: 15 cards, group *Projects & strategy*, IDs `proj.*`
+  - `src/content/concepts/influence.json`: 8 cards, group *Explain & influence*, IDs `com.*`
+  - `src/content/concepts/habits.json`: 6 cards, group *Learning & habits*, IDs `hab.*`
+- Exercises (56):
+  - `src/content/tracks/office.json`: 16, slot B, IDs `BO-<level>-<n>`
+  - `src/content/tracks/projects.json`: 16, slot E, IDs `EP-<level>-<n>`. Five are real cases: Denver airport, Sydney Opera House, Airbus A380, Heathrow Terminal 5 and the Big Dig
+  - `src/content/tracks/clarity.json`: 16 written drills with model answers, slot D, IDs `DC-<level>-<n>`
+  - `src/content/tracks/habits.json`: 8 reflections, slot F, IDs `FH-<n>`
+- Cards say how well established an idea is where that matters. Labels such as “decision laundering” and “elsewhere effect” are marked as practical terms, not research terms.
+- 29 existing B, D and E exercises are linked to the new cards.
+- Engine:
+  - a slot can set a `rotation`. Slot D uses it so that English keeps 6 of every 8 turns
+  - reflections now show the one seen longest ago. The old rule would have reached only 9 of the 16
+- The bank has 272 exercises and 142 concepts.
+
+**Next:**
+
+- More psychology and power theory: conformity, cognitive dissonance, personality, prospect theory, Sun Tzu, *The 48 Laws of Power*
 - Phase 4: emotional intelligence
 - General knowledge, once section G of the brief is supplied

@@ -1,0 +1,552 @@
+[
+ {
+  "id": "BO-1-1",
+  "type": "B",
+  "track": "office",
+  "level": 1,
+  "title": "The quiet conservator",
+  "focus": "when silence is misread",
+  "concepts": [
+   "off.visibility",
+   "bias.fae"
+  ],
+  "scenario": "Lena restores paintings at a city museum. In spring, two of her suggestions were waved away in meetings. Since then she has done excellent work but explains her choices only when someone asks.\n\nThe curators now tell the director that Lena is “secretive” and “not a team player”. The director is surprised: a year ago they called her a pleasure to work with.",
+  "tasks": [
+   "What do the curators actually know, and what have they added?",
+   "Give at least three explanations for Lena's silence.",
+   "How might each side be making the other worse?",
+   "What should Lena do this week? What should the director do?",
+   "How confident are you in your main explanation?"
+  ],
+  "keyPoints": [
+   "Separated observation (she explains only when asked) from judgment (“secretive”)",
+   "Named dismissal in spring as a possible cause, with at least two alternatives (workload, personal matters, a change in the curators)",
+   "Described the loop: silence → suspicion → colder treatment → more silence",
+   "Separated sharing opinions from sharing decisions and progress",
+   "Gave Lena a small, concrete step (for example, a short note on each treatment decision)",
+   "Gave the director a step too, such as asking Lena privately before accepting the label"
+  ],
+  "followups": [
+   "What evidence would show that Lena really doesn't value the team?",
+   "Is it fair to ask Lena to fix something she didn't start?",
+   "When have you gone quiet, and what did others probably think?"
+  ],
+  "analysis": "The curators have one observation and one story. “She explains only when asked” is a fact; “secretive” is an explanation, and it blames character when the timing points to a situation: the change followed two dismissals. Still, that is a hypothesis, not proof. The loop matters more than who began it, because either side can break it. Lena can reopen the information channel without winning any argument: a two-line note saying what she decided and why. The director can ask her what changed, privately, before the label spreads. Saying “she should communicate more” and stopping there would fix only half of the problem."
+ },
+ {
+  "id": "BO-1-2",
+  "type": "B",
+  "track": "office",
+  "level": 1,
+  "title": "Six small favours",
+  "focus": "invisible overcommitment",
+  "concepts": [
+   "off.overcommitment",
+   "proj.constraints"
+  ],
+  "scenario": "Tomas designs brochures for a university. In one month he agrees to six quick jobs: a poster, a logo change, photos for a dean, and three others. Each takes “an hour or two”. His main project, the course catalogue, goes out eight days late.\n\nHis manager writes in his review: “Tomas needs to improve his time management.”",
+  "tasks": [
+   "Is this mainly a time-management problem? Argue both sides.",
+   "What did each person who asked for a favour know, and not know?",
+   "What did Tomas do that made the problem harder to see?",
+   "Write what Tomas could have said to the fourth request.",
+   "What should the manager change?"
+  ],
+  "keyPoints": [
+   "Noticed that each requester saw only their own request",
+   "Said that nobody, including Tomas, had added up the hours",
+   "Separated “Can I do it?” from “Can I do it by the date?”",
+   "Gave Tomas some responsibility without giving him all of it",
+   "Wrote a reply that states a trade-off (“Yes, if the catalogue can move to the 14th”)",
+   "Suggested a change to the system, such as one place for requests"
+  ],
+  "followups": [
+   "Why do people find it hard to say what a favour will cost?",
+   "What if the dean insists?",
+   "How would you check whether Tomas was simply slow?"
+  ],
+  "analysis": "Both readings have something in them. Tomas said yes six times without naming a cost, so others had no reason to stop asking. But the manager's review treats a workload problem as a personal weakness, which means it will happen again to Tomas or to the next person. The missing fact is a number: how many hours did the favours take? If it was six, the review may be fair. If it was thirty, it isn't. A useful sentence at the fourth request would be: “I can do it, and it moves the catalogue by two days. Shall I ask Helen if that's all right?” It is friendly, honest and puts the choice where it belongs."
+ },
+ {
+  "id": "BO-1-3",
+  "type": "B",
+  "track": "office",
+  "level": 1,
+  "title": "Only Mei knows",
+  "focus": "the indispensability trap",
+  "concepts": [
+   "off.single-point",
+   "think.systems"
+  ],
+  "scenario": "Mei is the only person at a small hospital who fully understands the medicine-ordering system. Everyone loves her for it: she answers questions within minutes. She has applied for a promotion.\n\nHer manager says, “Honestly, Mei, you're too valuable where you are.” Recently she has also been finishing her own reports late.",
+  "tasks": [
+   "Why is being indispensable attractive to Mei? To her manager?",
+   "List the hidden costs for Mei, the team and the hospital.",
+   "Give two explanations for her late reports, and say how you would test them.",
+   "What could Mei do in the next month to make promotion possible?"
+  ],
+  "keyPoints": [
+   "Recognised the reward in being needed",
+   "Named the risk for the hospital: one absence could stop the work",
+   "Linked the late reports to interruptions as a possible cause, not a certain one",
+   "Suggested a test (for example, counting questions for a week)",
+   "Proposed sharing knowledge: written answers, training a colleague",
+   "Recognised that the manager's incentive is to keep things as they are"
+  ],
+  "followups": [
+   "Could Mei's efforts to share knowledge make her easier to replace? Should that stop her?",
+   "How can a manager reward people who prevent emergencies?",
+   "What do only you know at work or at home?"
+  ],
+  "analysis": "The arrangement suits everyone in the short term, which is why it lasts. Mei enjoys respect, colleagues get quick answers and the manager avoids a problem. The costs come later and are poorly seen: her interrupted days, the hospital's dependence on one person, and a career that stops because she is good at her job. The late reports could come from interruptions, but also from tiredness or loss of motivation after the refusal, so count before concluding. Her best argument is a plan: “By June, Jonas will be able to run this without me. Can we talk about the promotion on that basis?” It changes the obstacle into a condition that can be met."
+ },
+ {
+  "id": "BO-1-4",
+  "type": "B",
+  "track": "office",
+  "level": 1,
+  "title": "Charming upstairs",
+  "focus": "judging character by power",
+  "concepts": [
+   "off.power-test",
+   "bias.halo"
+  ],
+  "scenario": "You sit on a panel choosing a new head of department. Dr Varga gave the best interview: warm, funny and well prepared. The board members adore her.\n\nOver coffee, a receptionist mentions quietly that Dr Varga “was a bit different” before the panel came in. A junior doctor who worked with her two years ago says only, “I'd rather not comment.”",
+  "tasks": [
+   "What have you observed directly, and in what conditions?",
+   "How much weight should the two remarks carry? Why?",
+   "Give an innocent and a worrying explanation for each remark.",
+   "What would you do before the panel votes?"
+  ],
+  "keyPoints": [
+   "Noted that interviews show behaviour towards people with power",
+   "Treated the remarks as weak but relevant evidence",
+   "Gave plausible innocent explanations (nerves, a private reason for not commenting)",
+   "Avoided both ignoring the remarks and condemning on them",
+   "Proposed a fair check: references from people who reported to her, with the same questions for every candidate",
+   "Named the halo effect: charm in one area colouring everything"
+  ],
+  "followups": [
+   "Why might the junior doctor refuse to say more?",
+   "Is it fair to use a remark made over coffee?",
+   "If juniors confirm a problem but her results are excellent, what then?"
+  ],
+  "analysis": "The interview tells you how Dr Varga treats people who can give her a job. That's the least informative sample for this question. The two remarks come from people with less power, a more revealing position, but both are vague, and each has innocent readings. So they justify a question, not a verdict. The fair step is to ask for references from people she has managed, and to do it for every candidate, so that the process isn't built around a rumour. Ask for examples: “Describe a time when a junior made a mistake. What happened next?” If you find nothing, the remarks have cost her nothing."
+ },
+ {
+  "id": "BO-2-1",
+  "type": "B",
+  "track": "office",
+  "level": 2,
+  "title": "Green, green, green, red",
+  "focus": "status reports that hide risk",
+  "concepts": [
+   "off.status",
+   "think.probabilistic"
+  ],
+  "scenario": "A clinic is moving to a new building. For six weeks the project lead, Farid, reports “on track”. Two days before opening, he reports that it can't open: the fire permit has been stuck for a month.\n\nThe director is furious. “He lied to us.” Last year another lead reported a problem early and spent the next three weeks in daily review meetings.",
+  "tasks": [
+   "Did Farid lie? Define what you mean.",
+   "How could each weekly report have seemed reasonable to him?",
+   "What did last year's events teach people here?",
+   "Why is the jump from green to red worse than the delay?",
+   "Design a better reporting rule in three sentences."
+  ],
+  "keyPoints": [
+   "Separated deliberate lying from self-persuasion and from hiding a known risk",
+   "Showed how “it may be solved by next week” can repeat",
+   "Saw that early honesty had been punished before",
+   "Explained the loss of trust: earlier reports now look unreliable too",
+   "Separated the current state from the chance of recovery",
+   "Gave a rule with agreed triggers, or probabilities, set in advance"
+  ],
+  "followups": [
+   "Should Farid face consequences? What would they teach others?",
+   "How should the director react to the next yellow?",
+   "Where in your life do you report “fine” when it's yellow?"
+  ],
+  "analysis": "Farid probably never decided to deceive anyone. Each week he answered “Can I still save this?” when the director needed “Is it on track today?” Those are different questions, and he should have said which one he was answering. He knew about the permit for a month, so he does carry responsibility. But the director's organisation taught this behaviour when it answered honesty with three weeks of meetings. A good rule: “Anything blocked for five working days is yellow. Yellow means you get help within a day. Every report names its biggest risk and the odds.” Punishing Farid alone would teach the next lead to hide things better."
+ },
+ {
+  "id": "BO-2-2",
+  "type": "B",
+  "track": "office",
+  "level": 2,
+  "title": "“Use your judgment”",
+  "focus": "unclear delegation",
+  "concepts": [
+   "off.delegation",
+   "bias.hindsight"
+  ],
+  "scenario": "Aisha runs trips for a school. The insurance letter for tomorrow's trip hasn't arrived. She asks the head, who is walking to a meeting: “Should we go?” He says, “You're closer to it than I am. Use your judgment.”\n\nThe trip goes well, but a parent later complains about the insurance. The head tells the governors: “Aisha chose to go ahead.”",
+  "tasks": [
+   "Is the head's statement true? Is it honest?",
+   "What are the two possible meanings of “use your judgment”?",
+   "What could Aisha have said or written at the time?",
+   "Why might the head sincerely remember it this way?",
+   "How should Aisha raise it now?"
+  ],
+  "keyPoints": [
+   "Saw that a statement can be accurate and misleading, because it leaves out the consultation",
+   "Separated giving authority from passing on the risk",
+   "Offered a one-line confirmation, by message, at the time",
+   "Allowed for honest memory change as well as self-protection",
+   "Suggested a private, factual conversation that adds the missing step rather than accusing",
+   "Said that the insurance question itself should be settled by rule, not left to judgment"
+  ],
+  "followups": [
+   "What should a manager say if they really want to delegate?",
+   "If this happens a third time, what changes?",
+   "Was going ahead without the letter a good decision, whatever the result?"
+  ],
+  "analysis": "The statement is true and leaves out the part that matters: she asked, and he passed the decision back. He may believe his version. After a complaint, memory moves towards comfort. The best moment to prevent this cost ten seconds: “Thanks. I'll go ahead unless you tell me otherwise by five.” That isn't distrust; it lets a busy person correct a misunderstanding. Now, Aisha might say: “In the report to the governors, I'd like to add that I checked with you first. How shall we word it?” Note also that the result doesn't settle whether the choice was right. The trip went well, and going without confirmed insurance may still have been a poor decision."
+ },
+ {
+  "id": "BO-2-3",
+  "type": "B",
+  "track": "office",
+  "level": 2,
+  "title": "“I identified this opportunity”",
+  "focus": "credit in rooms you are not in",
+  "concepts": [
+   "off.credit",
+   "arg.evidence"
+  ],
+  "scenario": "Priyanka spent four months designing a healthier school menu programme. Her director presented it to the board. A colleague who was there tells you: “She said ‘I identified this opportunity’ and ‘I designed the pilot’. Priyanka's name didn't come up.”\n\nPriyanka asks your advice. She is angry and wants to email the board.",
+  "tasks": [
+   "What do you know, and how do you know it?",
+   "Give the kindest and least kind explanations of the director's “I”.",
+   "What test would separate them?",
+   "Assess the email to the board: benefits and risks.",
+   "What would you advise, in order?"
+  ],
+  "keyPoints": [
+   "Noted that the report is second-hand and incomplete",
+   "Considered “I” as shorthand for the team as well as credit-taking",
+   "Proposed a test, such as whether the director names Priyanka when asked",
+   "Saw that emailing the board risks her reputation before the facts are clear",
+   "Advised a direct, calm conversation with the director first",
+   "Added prevention: her name on the document, or asking beforehand how it will be presented"
+  ],
+  "followups": [
+   "What if the director says, “Everyone knows I mean the team”?",
+   "Does it matter that Priyanka may have been named in the written report?",
+   "When does protecting your credit become self-promotion?"
+  ],
+  "analysis": "One witness, one meeting, a few phrases: enough to ask, not enough to accuse. Managers often say “I” for a team without thinking, and some do it on purpose. The difference shows when there is an easy opportunity to name someone. So create one: “I heard the board liked the programme. Would you introduce me as the designer in the follow-up?” An honest director will say yes at once. The email to the board would make Priyanka the story instead of her work. Whatever the answer, she should stop relying on one messenger: her name on the documents and a short demonstration to the wider group speak without anyone's help."
+ },
+ {
+  "id": "BO-2-4",
+  "type": "B",
+  "track": "office",
+  "level": 2,
+  "title": "The quarrel about the cover",
+  "focus": "task or relationship conflict",
+  "concepts": [
+   "off.conflict-types",
+   "off.conflict-styles"
+  ],
+  "scenario": "Two editors, Ruth and Karim, have argued for three weeks about a book cover. The publisher ordered a reader survey: 61% preferred Ruth's version. Karim said the survey was badly designed. A second survey gave 58% for Ruth. Karim now says, “Ruth always gets her way.”\n\nLast year Ruth changed one of his covers without telling him.",
+  "tasks": [
+   "Which sentence tells you most about the conflict? Why?",
+   "Is this about the cover? Give evidence for and against.",
+   "Why have two surveys failed to settle it?",
+   "What would you do as the publisher, and in what order?",
+   "What would make you change your diagnosis?"
+  ],
+  "keyPoints": [
+   "Picked out “Ruth always gets her way” as a sign that the issue is personal or about fairness",
+   "Linked it to last year's change",
+   "Said that more data doesn't fix a problem of trust",
+   "Kept open the possibility that Karim's objection to the survey is valid",
+   "Dealt with trust and decision rights, not only the cover",
+   "Decided the cover, so the deadline isn't held by the quarrel"
+  ],
+  "followups": [
+   "Who should decide on covers?",
+   "What might Ruth honestly not know?",
+   "Have you ever argued about one thing when you were angry about another?"
+  ],
+  "analysis": "“Always” is the clue. It is about a history, not a cover. That fits last year's unannounced change, and it explains why the second survey changed nothing: it answered a question Karim was no longer asking. But don't dismiss him. A survey can be badly designed, and people with old grievances can still be right. Take the two matters separately. Settle the cover: name who decides and by when. Then bring up last year with both of them: “I think something about that change was never dealt with.” A lasting solution is a rule, such as no changes to another editor's cover without telling them. You would revise the diagnosis if Karim happily accepted a well-designed third survey."
+ },
+ {
+  "id": "BO-3-1",
+  "type": "B",
+  "track": "office",
+  "level": 3,
+  "title": "Blameless, officially",
+  "focus": "scapegoating after a review",
+  "concepts": [
+   "off.blame",
+   "bias.hindsight",
+   "think.causal"
+  ],
+  "scenario": "A patient at a care home received a double dose and recovered. The official review finds “no individual fault” and lists the causes: a nurse, Dina, misread a label; two similar bottles stood side by side; the night shift was two people short after a budget cut approved by the director.\n\nSix weeks later Dina has been taken off the medicine round “to give others experience”. The bottles have been moved. Staffing hasn't changed.",
+  "tasks": [
+   "What does the review say, and what does the organisation's behaviour say?",
+   "Rank the three causes. How did you decide?",
+   "Why is the third cause likely to be played down?",
+   "Is moving Dina necessarily unfair? What would you need to know?",
+   "What should the review board do now?"
+  ],
+  "keyPoints": [
+   "Compared the stated finding with what happened afterwards",
+   "Separated the nearest cause from the conditions that made it likely",
+   "Used a test such as “Would another competent nurse have made this error that night?”",
+   "Saw that the staffing cause implicates a senior decision",
+   "Allowed for a legitimate reason for the move (for example, Dina asked for it)",
+   "Proposed a follow-up that includes staffing, and a direct question about Dina's change of duties"
+  ],
+  "followups": [
+   "Can a report be honest if it doesn't say which cause mattered most?",
+   "What would you say to Dina?",
+   "If the nurse had skipped a required check to leave early, what would change?"
+  ],
+  "analysis": "The words say system; the actions so far say nurse. One cheap system fix was made, the costly one ignored and the most junior person moved. That pattern suggests blame without admitting it. It isn't proof: Dina may have asked for a break. Ask her. In ranking causes, avoid “the last person to touch it”. Two alike bottles and a short-staffed night would trap many competent nurses, so those conditions deserve weight. The staffing decision is uncomfortable because it leads to the director, which is exactly why the board should ask for it by name: what has been decided, by whom and when? Blameless doesn't mean that nobody is accountable. A deliberate shortcut would call for a different response."
+ },
+ {
+  "id": "BO-3-2",
+  "type": "B",
+  "track": "office",
+  "level": 3,
+  "title": "Three small changes",
+  "focus": "is it a pattern?",
+  "concepts": [
+   "off.managed-exit",
+   "think.bayes",
+   "bias.confirmation"
+  ],
+  "scenario": "Over five months Henrik, a senior buyer, has lost his largest supplier (“to balance workloads”), been left out of the planning meeting (“it's mostly marketing now”), and seen his trainee move to a colleague. He has had no negative feedback. When he asked his manager if something was wrong, she said, “Don't overthink it.”\n\nThe company is also reorganising: about a third of the staff have changed duties.",
+  "tasks": [
+   "List the evidence for “she wants me out” and for “ordinary reorganisation”.",
+   "How does the last sentence of the scenario change your estimate? Give a rough percentage before and after.",
+   "What was weak about Henrik's question?",
+   "Write a better one.",
+   "What should he do meanwhile, whichever is true?"
+  ],
+  "keyPoints": [
+   "Weighed at least two hypotheses",
+   "Used the base rate: with a third of staff affected, changes are less surprising",
+   "Asked how likely the evidence would be under each hypothesis",
+   "Noted that a vague question allowed a vague answer",
+   "Wrote a specific question naming the three changes",
+   "Suggested low-cost steps that help in both cases: a dated record, a talk about future role, looking at options"
+  ],
+  "followups": [
+   "What answer from the manager would most change your estimate?",
+   "What are the costs of being wrong in each direction?",
+   "How could confirmation bias affect what Henrik notices next?"
+  ],
+  "analysis": "Three losses in one direction with no feedback do fit an unspoken wish to see him leave. They also fit a reorganisation that is touching one employee in three. Before the last sentence you might have said 60%; after it perhaps 35 to 45%. The exact figure matters less than moving it. What still counts is direction: have other people's changes included gains as well as losses? That is the useful comparison. His question, “Is something wrong?”, invited comfort. A better one: “Since May I've lost the Brandt account, the planning meeting and Lucy. What role do you see for me by next summer?” An honest manager can answer that. A second vague reply would be evidence. Meanwhile, keep notes and quietly explore options. Neither is an accusation."
+ },
+ {
+  "id": "BO-3-3",
+  "type": "B",
+  "track": "office",
+  "level": 3,
+  "title": "Between two directors",
+  "focus": "the cost of neutrality",
+  "concepts": [
+   "off.neutrality",
+   "off.escalation"
+  ],
+  "scenario": "At a college, the director of teaching and the director of finance are in open conflict. You are the data analyst and work for both. You've given each the same honest figures.\n\nThis week the teaching director says, “I see you're helping Finance now.” The finance director asks you to “look again” at a number, and adds, “I need to know who I can count on.” The principal has said nothing.",
+  "tasks": [
+   "What is each director really asking for?",
+   "How do you know this is no longer a technical disagreement?",
+   "List your options, with the immediate and later costs of each.",
+   "Write your reply to the finance director.",
+   "When, and how, would you involve the principal?"
+  ],
+  "keyPoints": [
+   "Read the remarks as tests of loyalty, while allowing for other readings",
+   "Used a sign such as positions not moving with evidence",
+   "Recognised that neutrality has a cost and may not be believed",
+   "Kept the integrity of the figures as a fixed line",
+   "Wrote a reply that is warm, factual and gives both sides the same thing",
+   "Planned to raise the pressure with the principal as a problem to solve, not a complaint about a person"
+  ],
+  "followups": [
+   "If you had to lose the goodwill of one of them, how would you choose?",
+   "What if the number really does need correcting?",
+   "What should the principal have done a month ago?"
+  ],
+  "analysis": "Both directors are asking the same question, “Are you mine?”, and there's no wording that will please them both. Accept that and protect what matters most: figures people can trust. That is also your best long-term defence. A reply might be: “Happy to check it. If I find an error, I'll correct it and send the new version to both of you.” It is helpful, and it says that no one gets private numbers. The conflict sits above you, so in the end only the principal can solve it. Go with the effect, not the gossip: “I'm being asked to choose between two directors, and it's starting to affect whether people believe the data. Could you tell us all how you want this handled?”"
+ },
+ {
+  "id": "BO-3-4",
+  "type": "B",
+  "track": "office",
+  "level": 3,
+  "title": "The easiest line to cut",
+  "focus": "visible costs in a budget review",
+  "concepts": [
+   "off.cost-visibility",
+   "bias.availability",
+   "arg.burden"
+  ],
+  "scenario": "A museum must save 5%. The list of possible cuts includes one line in bold: “Freelance educator, 28,000”. In the meeting, a permanent colleague says: “I hear she needs a lot of support.” Two people nod.\n\nYou know that her workshops were full last year. You also know that the colleague's own post might be at risk.",
+  "tasks": [
+   "Why is this line attracting attention?",
+   "Assess the colleague's remark as evidence.",
+   "Does the colleague's possible motive make the remark false?",
+   "What information is missing from the table?",
+   "What would you say in the meeting? Write it."
+  ],
+  "keyPoints": [
+   "Saw that a cost with its own line is easier to cut than a cost spread across many",
+   "Noted that “I hear” gives no source, example or date",
+   "Avoided dismissing the claim because of the motive (that would be a circumstantial ad hominem)",
+   "Asked for the value side: income, visitors, what would be lost",
+   "Asked for the same comparison for less visible costs",
+   "Wrote a contribution that questions the evidence without attacking the colleague"
+  ],
+  "followups": [
+   "What if the figures show that she does cost more than she brings in?",
+   "How should she protect herself before next year's review?",
+   "Which costs in your own life are invisible?"
+  ],
+  "analysis": "The educator is not necessarily poor value. She is easy to see. A permanent post, an unused gallery or a failing system may cost far more and have no line in bold. The remark is hearsay. Its speaker may gain from it, which is a reason to check it, but not a reason to call it false: people with motives are sometimes right. So turn it into something that can be tested: “Could we get examples of the support she needed? And before we choose, could we see income and visitor numbers next to each cost, for permanent programmes too?” If the numbers go against her, the cut may be right. What isn't acceptable is deciding by which cost is easiest to notice."
+ },
+ {
+  "id": "BO-4-1",
+  "type": "B",
+  "track": "office",
+  "level": 4,
+  "title": "Several people have concerns",
+  "focus": "one source counted three times",
+  "concepts": [
+   "off.whisper",
+   "arg.falsifiability",
+   "bias.availability"
+  ],
+  "scenario": "You are deciding whether to promote Samuel. His results are strong. Three managers tell you, separately, that they have “concerns about his reliability”. None gives an example. Two add, “I probably shouldn't say this.”\n\nYou notice that all three work closely with Greta, who also wants the job. Greta herself has said only good things about him.",
+  "tasks": [
+   "How strong is the evidence from three managers? What does it depend on?",
+   "Why does reluctance make a claim sound more credible? Should it?",
+   "Set out at least three hypotheses, including that the concern is true.",
+   "What questions will you ask, and whom?",
+   "What must you avoid, in fairness to Samuel and to Greta?"
+  ],
+  "keyPoints": [
+   "Asked whether the three opinions are independent or from one source",
+   "Noted that vague claims can't be checked or answered",
+   "Kept a real reliability problem as a live hypothesis",
+   "Didn't treat Greta's motive or closeness as proof",
+   "Asked each manager for an example, a date and whether they saw it themselves",
+   "Gave Samuel a chance to respond to anything specific",
+   "Set a rule for the decision: claims with no example don't count"
+  ],
+  "followups": [
+   "What if one manager then gives a real, serious example?",
+   "Greta praised him openly. How should that affect your view, if at all?",
+   "How would you design promotions so that this matters less?"
+  ],
+  "analysis": "Three independent reports would be strong evidence. One report heard three times is one report. So the first question isn't “Is it true?” but “How do you know?” Ask each of them: what happened, when, and did you see it? If all three answers lead back to the same conversation, you've learned how much weight to give them. If one saw him miss a deadline that mattered, you've learned something else. Reluctance proves nothing either way. It sounds honest, and careful people and manipulators both use it. Be equally careful with Greta. Working closely with someone isn't evidence of a campaign, and suspecting her on that basis would repeat the same mistake. Decide on what can be named, and tell Samuel anything specific so that he can answer."
+ },
+ {
+  "id": "BO-4-2",
+  "type": "B",
+  "track": "office",
+  "level": 4,
+  "title": "What the trustees already knew",
+  "focus": "withheld context",
+  "concepts": [
+   "off.withholding",
+   "think.base-rates",
+   "bias.fae"
+  ],
+  "scenario": "Nadia presents a plan to a charity's trustees. The chair stops her after two minutes: “We rejected this in April. Didn't anyone tell you?” Nobody had. Afterwards her colleague Pavel says, “Sorry, I assumed you knew.”\n\nIt is the third time in a year that Nadia has missed something that Pavel knew. He has also shared useful information with her many times.",
+  "tasks": [
+   "What makes deliberate withholding hard to prove here?",
+   "The third time in a year: how would you decide whether that is a lot?",
+   "What does the last sentence do to your judgment?",
+   "What should Nadia say to the trustees now?",
+   "Design a protection that works whether Pavel is careless or calculating."
+  ],
+  "keyPoints": [
+   "Compared the claim with ordinary rates of forgetting in the organisation",
+   "Asked about direction and timing: whose gaps, and at which moments",
+   "Used the times he did share as evidence too, not only the misses",
+   "Avoided a conclusion about his character",
+   "Drafted a calm statement to the trustees that gives the fact without blaming",
+   "Proposed a structural fix: a second source or a written briefing before trustee meetings"
+  ],
+  "followups": [
+   "What pattern over the next six months would change your mind?",
+   "Should Nadia tell Pavel that she has noticed?",
+   "Whose job was it to brief her?"
+  ],
+  "analysis": "Count properly before judging. Three misses mean little alone. How often does Pavel share, how often do others miss things, and did these three fall at the worst moments? He has shared many times, which weakens the hostile reading, though a calculating person might share the small things. You can't settle it, and you don't have to. A second source and a one-page briefing before each trustee meeting would have prevented all three, whatever the motive. To the trustees: “I wasn't aware of the April decision, and I should have checked. May I come back with what has changed since then?” It takes responsibility for her part and doesn't point at Pavel. Then ask a question most people miss: why does a charity's memory of its own decisions depend on one colleague?"
+ },
+ {
+  "id": "BO-4-3",
+  "type": "B",
+  "track": "office",
+  "level": 4,
+  "title": "The helpful reformer",
+  "focus": "sincere motives, political effects",
+  "concepts": [
+   "proj.fence",
+   "off.conflict-types",
+   "think.second-order"
+  ],
+  "scenario": "A new operations manager, Ilse, joins a publishing house. In her first month she cancels a weekly call, merges two approval steps and moves invoices to a new form. She is polite, hard-working and has data: the call cost 11 staff hours a week.\n\nBy the third month, two departments have ordered the same licence, three authors were paid late, and long-serving staff say, “She doesn't listen.” Ilse says, “People here resist any change.”",
+  "tasks": [
+   "State Ilse's best case, then the staff's best case.",
+   "What did the 11-hour figure measure, and what did it leave out?",
+   "Why did nobody warn her? Give at least two explanations with different implications.",
+   "Both sides have started to explain each other's character. What is the effect?",
+   "Advise Ilse on what to do on Monday."
+  ],
+  "keyPoints": [
+   "Presented both cases fairly",
+   "Saw that the cost of the call was measured and its benefit wasn't",
+   "Connected the duplicate order to the call's hidden function",
+   "Considered whether staff stayed silent or warned her and weren't heard",
+   "Noted the shift from a task conflict to a relationship conflict",
+   "Advised steps such as asking what each rule prevented, restoring the function (not necessarily the call) and keeping changes that work"
+  ],
+  "followups": [
+   "Is it possible that Ilse was right to cancel the call?",
+   "What did the long-serving staff owe her?",
+   "How do you tell resistance from information?"
+  ],
+  "analysis": "Ilse isn't arrogant, and the staff aren't lazy. She measured what was easy to measure: the call's cost. Nobody had written down its use, which was the moment when departments discovered each other's plans. Why no warning? Perhaps no one knew what the call did until it was gone. Perhaps they warned her and she heard complaint. Perhaps they chose to let her fail. Each calls for a different response, so she should ask. “They resist change” and “she doesn't listen” are now protecting both sides from learning anything. On Monday: “I removed things without understanding what they did. What have we lost?” Then replace the function cheaply, perhaps with a shared list of planned purchases. She needn't bring back 11 hours. Admitting one mistake will win more cooperation than defending ten good decisions."
+ },
+ {
+  "id": "BO-4-4",
+  "type": "B",
+  "track": "office",
+  "level": 4,
+  "title": "Everyone meets their target",
+  "focus": "structural conflict",
+  "concepts": [
+   "proj.silos",
+   "proj.incentives",
+   "bias.fae"
+  ],
+  "scenario": "In a furniture company, Sales promises delivery in two weeks and earns bonuses on orders. The factory earns bonuses on low cost, so it makes large batches, which takes four weeks. Customer service is measured on short calls.\n\nAll three departments met their targets this year. Complaints rose by 40%. The managers describe one another as liars, dinosaurs and robots. The CEO has booked a two-day workshop on trust.",
+  "tasks": [
+   "Explain each department's behaviour without mentioning anyone's personality.",
+   "What will the workshop change, and what won't it?",
+   "Propose one shared goal and say what each department would give up for it.",
+   "How could your new goal be gamed?",
+   "What would you tell the CEO in under a minute?"
+  ],
+  "keyPoints": [
+   "Explained behaviour through incentives, not character",
+   "Saw that all three can succeed while the company fails",
+   "Predicted that a workshop may help relationships but will leave the incentives in place",
+   "Proposed a single, time-limited goal that crosses departments (e.g. orders delivered on the promised date)",
+   "Named a real sacrifice for each department",
+   "Identified a way to game the goal and a safeguard (e.g. Sales promising ten weeks)"
+  ],
+  "followups": [
+   "Could personality still matter here? How would you find out?",
+   "Who designed these targets, and how will they feel about your advice?",
+   "Where else have you seen people succeed at the wrong thing?"
+  ],
+  "analysis": "Put three different people in these jobs and you would probably get the same quarrels. Sales is paid to promise, the factory is paid to batch and customer service is paid to hang up. The insults explain nothing. They are what a badly designed system feels like from inside. A workshop may make the managers kinder to each other on Thursday, and on Friday the bonuses will be waiting. A shared goal, “for six months, 95% of orders arrive on the date we promised”, needs sacrifice: Sales gives up two-week promises, the factory gives up some batch savings and customer service gives up short calls. It can be gamed by promising ten weeks, so track the promised time too. To the CEO: “They aren't fighting because they don't trust each other. They don't trust each other because we pay them to fight.”"
+ }
+]

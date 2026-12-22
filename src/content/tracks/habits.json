@@ -1,0 +1,258 @@
+[
+ {
+  "id": "FH-1",
+  "type": "F",
+  "track": "habits",
+  "level": 0,
+  "title": "Close the book",
+  "focus": "testing what you really know",
+  "concepts": [
+   "hab.retrieval",
+   "hab.ultralearning"
+  ],
+  "scenario": "Think of something you've read, watched or saved in the past month because you wanted to learn it. Don't look at it again yet.",
+  "tasks": [
+   "Write down its three most important points from memory.",
+   "Mark each one: could you explain it, or do you only recognise it?",
+   "Now check the source. What was missing or wrong?",
+   "When will you test yourself again? Name the day."
+  ],
+  "keyPoints": [
+   "Tried to remember before looking",
+   "Told explaining and recognising apart",
+   "Found at least one gap or mistake",
+   "Set a date for the next test"
+  ],
+  "followups": [
+   "Why did you save it in the first place?",
+   "How many of your saved items have you ever opened again?",
+   "Who could you explain this to this week?"
+  ],
+  "analysis": "Rereading brings a pleasant feeling of familiarity, and it's easy to mistake that for knowledge. Trying to remember is less pleasant and works better, even when you fail at first, as long as you check afterwards. If you could recall only one point of three, that isn't a verdict on your memory. It's an exact map of what to study. One idea that you can explain is worth more than twenty saved articles."
+ },
+ {
+  "id": "FH-2",
+  "type": "F",
+  "track": "habits",
+  "level": 0,
+  "title": "Ready, or hiding?",
+  "focus": "endless preparation",
+  "concepts": [
+   "hab.prerequisites"
+  ],
+  "scenario": "Choose something you've been meaning to do for more than a month: a conversation, an application, a first draft, a class.",
+  "tasks": [
+   "What do you say must happen first?",
+   "Was that condition there from the beginning, or did you add it later?",
+   "What might someone see or judge if you started today?",
+   "Define “ready” so that another person could check it.",
+   "Choose a date, and one person who will know about it."
+  ],
+  "keyPoints": [
+   "Named a real postponed task",
+   "Checked honestly whether the condition moved",
+   "Identified the uncomfortable part",
+   "Defined “ready” in checkable terms",
+   "Set a date and told someone, or planned to"
+  ],
+  "followups": [
+   "What did you feel the last time you postponed it?",
+   "What's the smallest version you could do in 20 minutes?",
+   "Could it be that you simply don't want to do it any more?"
+  ],
+  "analysis": "Preparation and avoidance look the same from outside. The difference is whether the finishing line stands still. If you've added a new condition each time the old one was met, the conditions aren't the reason. Relief is a good clue: when postponing feels like putting down a heavy bag, the task probably carries a risk of being judged. Don't answer with harshness, which only makes the task heavier. Make it smaller and give it a date. And take the third possibility seriously: sometimes the honest answer is to let it go."
+ },
+ {
+  "id": "FH-3",
+  "type": "F",
+  "track": "habits",
+  "level": 0,
+  "title": "Where should you be?",
+  "focus": "being in one place",
+  "concepts": [
+   "hab.elsewhere"
+  ],
+  "scenario": "Think of a time this week when you were doing one thing and feeling that you should be doing another: resting with a guilty conscience, or working while missing people at home.",
+  "tasks": [
+   "Describe the moment: where, when, what?",
+   "Finish the sentence: “I should be…”",
+   "If you'd been there instead, would you have thought of the first place?",
+   "What did you really get from that hour?",
+   "Plan one block of time for the coming week with a single purpose. What will you do when the thought returns?"
+  ],
+  "keyPoints": [
+   "Described one specific moment",
+   "Named the “should”",
+   "Noticed whether the “should” moves with you",
+   "Planned a specific block with a clear purpose",
+   "Planned a response to the thought other than obeying it"
+  ],
+  "followups": [
+   "Whose voice is that “should”?",
+   "Is there a real promise behind the feeling that needs to be dealt with?",
+   "What would “enough” look like today?"
+  ],
+  "analysis": "Sometimes the feeling is right: you've made a promise and you're neglecting it. Then it needs a decision, not a breathing exercise. But if the “should” changes direction whenever you change places, no place can satisfy it. Deciding in advance helps, because then rest isn't stolen from anything. When the thought returns, you needn't fight it: “There's that thought again. I decided this yesterday.” If guilt is with you most days, whatever you do, talking to a doctor or counsellor is a sensible step."
+ },
+ {
+  "id": "FH-4",
+  "type": "F",
+  "track": "habits",
+  "level": 0,
+  "title": "The ten seconds you didn't take",
+  "focus": "pausing before acting",
+  "concepts": [
+   "hab.pause"
+  ],
+  "scenario": "Recall something from the past two weeks that you did too quickly: a message, a purchase, a promise, a repair, a sharp answer.",
+  "tasks": [
+   "What happened, in two sentences?",
+   "What did acting quickly spare you from feeling?",
+   "What would you have noticed with a ten-second pause? With a night's sleep?",
+   "Write a rule: “When X happens, I will first Y.”",
+   "In which situations is your speed a strength?"
+  ],
+  "keyPoints": [
+   "Chose a real, recent example",
+   "Named the discomfort behind the hurry",
+   "Matched the length of the pause to the situation",
+   "Wrote a when–then rule with a clear signal",
+   "Recognised that speed is sometimes right"
+  ],
+  "followups": [
+   "What did it cost to repair?",
+   "What signal in your body tells you that you're rushing?",
+   "Who do you know who pauses well, and what do they do?"
+  ],
+  "analysis": "Hurry often isn't about time. An open question, an angry message or an unexplained fault is uncomfortable, and any action at all brings relief. A rule tied to a signal (“When a message makes me angry, I'll write the answer but send it after lunch”) works better than “be more patient”, because you don't have to decide in the heat of the moment. Keep the pause small enough to use. A night is for the message that might end a friendship, not for choosing a sandwich."
+ },
+ {
+  "id": "FH-5",
+  "type": "F",
+  "track": "habits",
+  "level": 0,
+  "title": "A decision, before you know",
+  "focus": "the decision journal",
+  "concepts": [
+   "hab.decision-journal",
+   "bias.hindsight"
+  ],
+  "scenario": "Choose a decision that you've made recently, or will make this week, whose result you don't know yet.",
+  "tasks": [
+   "What are you deciding, and what are you rejecting?",
+   "What is your most important reason?",
+   "What do you expect to happen, and by when?",
+   "How sure are you, in percent?",
+   "When will you look at this again?"
+  ],
+  "keyPoints": [
+   "Chose a decision with an open outcome",
+   "Named the rejected option",
+   "Made a prediction that can turn out true or false",
+   "Gave a percentage",
+   "Set a review date"
+  ],
+  "followups": [
+   "What would make you change your mind before then?",
+   "If it goes wrong, how will you tell a bad decision from bad luck?",
+   "How sure would a sensible stranger be?"
+  ],
+  "analysis": "In six months you'll know the result, and you'll feel that you always knew. This note is protection against that. “It'll be good” can't be checked, but “I'll still be glad I moved in June, 75%” can. When you return, ask two separate questions: how did it turn out, and was it well decided with what I knew? One entry teaches little. After twenty, you may discover that your 90% is really 70%, which is one of the most useful things you can know about yourself."
+ },
+ {
+  "id": "FH-6",
+  "type": "F",
+  "track": "habits",
+  "level": 0,
+  "title": "What did my silence say?",
+  "focus": "visibility at work and at home",
+  "concepts": [
+   "off.visibility"
+  ],
+  "scenario": "Think of a person or a group you've been quieter with recently, at work, in your family or among friends.",
+  "tasks": [
+   "When did it begin, and what happened before?",
+   "How do you explain your silence? How might they explain it?",
+   "What do they not know that would change their view?",
+   "Is there one piece of information you could share this week without reopening the argument?"
+  ],
+  "keyPoints": [
+   "Found a specific relationship and a rough starting point",
+   "Gave their probable explanation fairly",
+   "Separated opinions from simple information",
+   "Chose one small, concrete message"
+  ],
+  "followups": [
+   "What if they really don't care?",
+   "Whose silence have you explained unkindly?",
+   "When is silence the right answer?"
+  ],
+  "analysis": "You know the reasons for your silence. They only hear the silence, and people rarely fill a gap with the kindest explanation. You needn't start the argument again to close it. “I've been quiet because I've had a lot on” or “This is what I decided about the holidays, and why” is enough to change the picture. Silence can also be right, for example to protect yourself from someone who uses what you say against you. The question is whether you chose it or slid into it."
+ },
+ {
+  "id": "FH-7",
+  "type": "F",
+  "track": "habits",
+  "level": 0,
+  "title": "What have you already promised?",
+  "focus": "seeing your whole load",
+  "concepts": [
+   "off.overcommitment",
+   "com.assertive"
+  ],
+  "scenario": "Take three minutes to list everything you've agreed to do for other people in the next two weeks, large and small, at work and at home.",
+  "tasks": [
+   "Write a rough number of hours beside each one.",
+   "Add them up. Compare the total with the time you really have.",
+   "Which one did you accept without thinking?",
+   "Choose one to move, reduce or return. Write the message.",
+   "Who needs to know today, and not on the due date?"
+  ],
+  "keyPoints": [
+   "Made a real list, including the small things",
+   "Estimated hours and added them up",
+   "Compared the total with the time available",
+   "Wrote a clear and polite message for one item",
+   "Warned someone early, or found that it all fits"
+  ],
+  "followups": [
+   "What did you leave off the list?",
+   "What do you gain by saying yes?",
+   "What sentence will you use for the next request?"
+  ],
+  "analysis": "No single promise was too big. It's the sum that nobody has seen, perhaps not even you. Most people find that the total is bigger than they felt and that a few small favours take up a surprising share. A message sent today is a change of plan. The same message on the due date is a broken promise. Try: “I said I'd do this by Friday. I've looked at my week, and I can do it properly by Tuesday. Does that work?” And if everything fits, enjoy that: you've now checked instead of only worrying."
+ },
+ {
+  "id": "FH-8",
+  "type": "F",
+  "track": "habits",
+  "level": 0,
+  "title": "How do you treat people who can't help you?",
+  "focus": "the power test, applied to yourself",
+  "concepts": [
+   "off.power-test",
+   "bias.self-serving"
+  ],
+  "scenario": "Think about the past week, and about the people with less power than you in that moment: a waiter, a junior colleague, a call-centre worker, a child, a stranger who was in your way.",
+  "tasks": [
+   "Describe one moment that you're content with.",
+   "Describe one that you'd rather not have filmed.",
+   "What was your excuse? Would you accept it from someone else?",
+   "What would that person say about you?",
+   "Is there something to repair? What will you do?"
+  ],
+  "keyPoints": [
+   "Chose real people and moments",
+   "Included one uncomfortable example",
+   "Applied the same standard to own excuse as to other people's",
+   "Tried to see it from the other person's side",
+   "Named a repair or a specific change"
+  ],
+  "followups": [
+   "Is there a time of day or a situation in which it happens more often?",
+   "Who would tell you honestly if you were difficult to work with?",
+   "Who treated you well when you had nothing to offer?"
+  ],
+  "analysis": "We judge others by what they do and ourselves by what we meant. That's why this exercise asks for a moment and not for an opinion about your character. One bad minute doesn't make you a bad person: tiredness and stress explain a lot. But an explanation isn't an apology, and the waiter knew nothing of your day. A short repair often costs less than expected: “I was rude yesterday. It wasn't about you. I'm sorry.” If you couldn't think of an uncomfortable moment at all, that may be good news, or it may be worth asking someone who'd tell you the truth."
+ }
+]
